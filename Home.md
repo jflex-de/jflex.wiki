@@ -1,6 +1,6 @@
 ## Welcome to the JFlex wiki!
 
-This is a space to collect documentation and articles that are not included with the main distribution and links to external JFlex grammars.
+This is a space to collect documentation and articles that are not included with the main distribution and links to [[external JFlex grammars|External-JFlex-Grammars]].
 
 See http://jflex.de for the main project home page.
 
