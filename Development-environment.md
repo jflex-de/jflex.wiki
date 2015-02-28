@@ -21,6 +21,6 @@ It's important to
 
 ## Import generated sources
 
-1. Execute *Maven* > *Build*
+1. Execute *Run as* > *Maven Build*
 2. Open Properties for `jflex`
 3. In *Java Build Path*, select *Add Folder…* and add `target/generated-sources/jflex`.
