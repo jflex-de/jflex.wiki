@@ -1,5 +1,3 @@
-## External JFlex Grammars
-
 Below is a list of known JFlex scanner specifications that are not included in JFlex's source tree. 
 
 ### Schedulix (https://github.com/schedulix/schedulix)
