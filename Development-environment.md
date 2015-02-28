@@ -23,4 +23,6 @@ It's important to
 
 1. Execute *Run as* > *Maven Build*
 2. Open Properties for `jflex`
-3. In *Java Build Path*, select *Add Folder…* and add `target/generated-sources/jflex`.
+3. In *Java Build Path*
+  * select *Source* tab, *Add Folder…* and add `jflex/target/generated-sources/jflex`.
+  * select *Librairies* tab, *Add JARs* and add `jflex/lib/java-cup-11a.jar`
