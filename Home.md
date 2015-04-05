@@ -12,4 +12,4 @@ Please use the [github issue tracker](https://github.com/jflex-de/jflex/issues) 
 
 # Contributors
 
-Please read the [[Contributing guide|CONTRIBUTING.md]].
+Please read the [Contributing guide](https://github.com/jflex-de/jflex/edit/master/CONTRIBUTING.md).
