@@ -12,4 +12,4 @@ Please use the [github issue tracker](https://github.com/jflex-de/jflex/issues) 
 
 # Contributors
 
-If you'd like to contribute and are an Eclipse user, there is help on how to set up your [[development environment]].
+Please read the [[Contributing guide|CONTRIBUTING.md]].
