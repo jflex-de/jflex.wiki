@@ -1,3 +1,9 @@
+# General prerequisite
+
+* JDK 5
+* Maven 3
+* git
+
 # How to develop with Eclipse Luna?
 
 ## Create a workspace
