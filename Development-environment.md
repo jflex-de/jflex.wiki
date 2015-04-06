@@ -1,6 +1,6 @@
-# General prerequisite
+# General prerequisites
 
-* JDK 5
+* JDK 6
 * Maven 3
 * git
 
