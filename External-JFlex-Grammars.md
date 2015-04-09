@@ -16,9 +16,9 @@ Below is a list of known JFlex scanner specifications that are not included in J
   * http://svn.apache.org/repos/asf/lucene/dev/trunk/lucene/analysis/common/src/java/org/apache/lucene/analysis/standard/ClassicTokenizerImpl.jflex
   * http://svn.apache.org/repos/asf/lucene/dev/trunk/lucene/analysis/common/src/java/org/apache/lucene/analysis/charfilter/HTMLStripCharFilter.jflex
 
-### idea-jflex (http://code.google.com/p/idea-jflex/)
+### idea-jflex (https://github.com/jflex-de/idea-jflex/)
 
-  * http://code.google.com/p/idea-jflex/source/browse/trunk/src/org/intellij/lang/jflex/lexer/JFlex.flex 
+  * https://github.com/jflex-de/idea-jflex/blob/master/src/org/intellij/lang/jflex/lexer/JFlex.flex
 
 ### JetBrains IntelliJ IDEA Community Edition (http://www.jetbrains.org/)
 
