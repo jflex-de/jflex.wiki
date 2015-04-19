@@ -1,13 +1,4 @@
 Below is a list of known JFlex scanner specifications that are not included in JFlex's source tree. 
-
-### Schedulix (https://github.com/schedulix/schedulix)
-
-  * https://github.com/schedulix/schedulix/blob/master/src/server/parser/cmdline/CmdLineScanner.jlex
-  * https://github.com/schedulix/schedulix/blob/master/src/server/parser/Scanner.jlex
-  * https://github.com/schedulix/schedulix/blob/master/src/server/parser/triggerexpr/ExprScanner.jlex
-  * https://github.com/schedulix/schedulix/blob/master/src/shell/MiniScanner.jlex
-  * https://github.com/schedulix/schedulix/blob/master/src/tools/MiniParse.jlex
-  * https://github.com/schedulix/schedulix/blob/master/src/tools/Scanner.jlex
   
 ### Lucene (http://lucene.apache.org/core)
 
@@ -42,6 +33,19 @@ Below is a list of known JFlex scanner specifications that are not included in J
   * http://git.jetbrains.org/?p=idea/community.git;a=blob_plain;f=xml/xml-psi-impl/src/com/intellij/lexer/_DtdLexer.flex;hb=master
   * http://git.jetbrains.org/?p=idea/community.git;a=blob_plain;f=xml/xml-psi-impl/src/com/intellij/lexer/_HtmlLexer.flex;hb=master
   * http://git.jetbrains.org/?p=idea/community.git;a=blob_plain;f=xml/xml-psi-impl/src/com/intellij/lexer/_XmlLexer.flex;hb=master
+
+### json-simple parser (https://github.com/fangyidong/json-simple)
+
+  * https://github.com/fangyidong/json-simple/blob/master/doc/json.lex
+
+### Schedulix (https://github.com/schedulix/schedulix)
+
+  * https://github.com/schedulix/schedulix/blob/master/src/server/parser/cmdline/CmdLineScanner.jlex
+  * https://github.com/schedulix/schedulix/blob/master/src/server/parser/Scanner.jlex
+  * https://github.com/schedulix/schedulix/blob/master/src/server/parser/triggerexpr/ExprScanner.jlex
+  * https://github.com/schedulix/schedulix/blob/master/src/shell/MiniScanner.jlex
+  * https://github.com/schedulix/schedulix/blob/master/src/tools/MiniParse.jlex
+  * https://github.com/schedulix/schedulix/blob/master/src/tools/Scanner.jlex
 
 ### Jsyntaxpane (http://code.google.com/p/jsyntaxpane/)
 
@@ -95,6 +99,6 @@ Look in each (sub)directory for *.lex files:
 
   * See .zip file from link "in this file": http://www.javaranch.com/journal/2008/04/Journal200804.jsp#a4 
 
-### Article: "Analizador l&eacute;xico, sint&aacute;ctico y sem&aacute;ntico con JFlex y CUP"
+### Article: "Analizador léxico, sintáctico y semántico con JFlex y CUP"
 
   * http://crysol.org/es/node/819 
