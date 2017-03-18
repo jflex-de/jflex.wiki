@@ -13,26 +13,26 @@ Below is a list of known JFlex scanner specifications that are not included in J
 
 ### JetBrains IntelliJ IDEA Community Edition (http://www.jetbrains.org/)
 
-  * http://git.jetbrains.org/?p=idea/community.git;a=blob_plain;f=java/java-impl/src/com/intellij/spi/parsing/_SPILexer.flex;hb=master
-  * http://git.jetbrains.org/?p=idea/community.git;a=blob_plain;f=java/java-psi-impl/src/com/intellij/lang/java/lexer/_JavaDocLexer.flex;hb=master
-  * http://git.jetbrains.org/?p=idea/community.git;a=blob_plain;f=java/java-psi-impl/src/com/intellij/lang/java/lexer/_JavaLexer.flex;hb=master
-  * http://git.jetbrains.org/?p=idea/community.git;a=blob_plain;f=platform/lang-impl/src/com/intellij/codeInsight/template/impl/TemplateTextLexer.flex;hb=master
-  * http://git.jetbrains.org/?p=idea/community.git;a=blob_plain;f=platform/lang-impl/src/com/intellij/codeInsight/template/impl/_MacroLexer.flex;hb=master
-  * http://git.jetbrains.org/?p=idea/community.git;a=blob_plain;f=platform/lang-impl/src/com/intellij/ide/fileTemplates/impl/FileTemplateTextLexer.flex;hb=master
-  * http://git.jetbrains.org/?p=idea/community.git;a=blob_plain;f=platform/lang-impl/src/com/intellij/psi/search/scope/packageSet/lexer/_ScopesLexer.flex;hb=master
-  * http://git.jetbrains.org/?p=idea/community.git;a=blob_plain;f=plugins/groovy/groovy-psi/src/org/jetbrains/plugins/groovy/lang/groovydoc/lexer/gdoc.flex;hb=master
-  * http://git.jetbrains.org/?p=idea/community.git;a=blob_plain;f=plugins/groovy/groovy-psi/src/org/jetbrains/plugins/groovy/lang/lexer/groovy.flex;hb=master
-  * http://git.jetbrains.org/?p=idea/community.git;a=blob_plain;f=plugins/properties/src/com/intellij/lang/properties/parsing/Properties.flex;hb=master
-  * http://git.jetbrains.org/?p=idea/community.git;a=blob_plain;f=plugins/tasks/tasks-core/jira/src/com/intellij/tasks/jira/jql/JqlLexer.flex;hb=master
-  * http://git.jetbrains.org/?p=idea/community.git;a=blob_plain;f=plugins/xpath/xpath-lang/src/org/intellij/lang/xpath/xpath-lexer.flex;hb=master
-  * http://git.jetbrains.org/?p=idea/community.git;a=blob_plain;f=python/rest/src/com/jetbrains/rest/lexer/rest.flex;hb=master
-  * http://git.jetbrains.org/?p=idea/community.git;a=blob_plain;f=python/src/com/jetbrains/python/buildout/config/lexer/buildout.cfg.flex;hb=master
-  * http://git.jetbrains.org/?p=idea/community.git;a=blob_plain;f=python/src/com/jetbrains/python/lexer/Python.flex;hb=master
-  * http://git.jetbrains.org/?p=idea/community.git;a=blob_plain;f=python/src/com/jetbrains/python/psi/types/PyType.flex;hb=master
-  * http://git.jetbrains.org/?p=idea/community.git;a=blob_plain;f=RegExpSupport/src/org/intellij/lang/regexp/regexp-lexer.flex;hb=master
-  * http://git.jetbrains.org/?p=idea/community.git;a=blob_plain;f=xml/xml-psi-impl/src/com/intellij/lexer/_DtdLexer.flex;hb=master
-  * http://git.jetbrains.org/?p=idea/community.git;a=blob_plain;f=xml/xml-psi-impl/src/com/intellij/lexer/_HtmlLexer.flex;hb=master
-  * http://git.jetbrains.org/?p=idea/community.git;a=blob_plain;f=xml/xml-psi-impl/src/com/intellij/lexer/_XmlLexer.flex;hb=master
+  * https://upsource.jetbrains.com/IDEA/file/HEAD/community/java/java-impl/src/com/intellij/spi/parsing/_SPILexer.flex
+  * https://upsource.jetbrains.com/IDEA/file/HEAD/community/java/java-psi-impl/src/com/intellij/lang/java/lexer/_JavaDocLexer.flex
+  * https://upsource.jetbrains.com/IDEA/file/HEAD/community/java/java-psi-impl/src/com/intellij/lang/java/lexer/_JavaLexer.flex
+  * https://upsource.jetbrains.com/IDEA/file/HEAD/community/platform/lang-impl/src/com/intellij/codeInsight/template/impl/TemplateTextLexer.flex
+  * https://upsource.jetbrains.com/IDEA/file/HEAD/community/platform/lang-impl/src/com/intellij/codeInsight/template/impl/_MacroLexer.flex
+  * https://upsource.jetbrains.com/IDEA/file/HEAD/community/platform/lang-impl/src/com/intellij/ide/fileTemplates/impl/FileTemplateTextLexer.flex
+  * https://upsource.jetbrains.com/IDEA/file/HEAD/community/platform/lang-impl/src/com/intellij/psi/search/scope/packageSet/lexer/_ScopesLexer.flex
+  * https://upsource.jetbrains.com/IDEA/file/HEAD/community/plugins/groovy/groovy-psi/src/org/jetbrains/plugins/groovy/lang/groovydoc/lexer/gdoc.flex
+  * https://upsource.jetbrains.com/IDEA/file/HEAD/community/plugins/groovy/groovy-psi/src/org/jetbrains/plugins/groovy/lang/lexer/groovy.flex
+  * https://upsource.jetbrains.com/IDEA/file/HEAD/community/plugins/properties/src/com/intellij/lang/properties/parsing/Properties.flex
+  * https://upsource.jetbrains.com/IDEA/file/HEAD/community/plugins/tasks/tasks-core/jira/src/com/intellij/tasks/jira/jql/JqlLexer.flex
+  * https://upsource.jetbrains.com/IDEA/file/HEAD/community/plugins/xpath/xpath-lang/src/org/intellij/lang/xpath/xpath-lexer.flex
+  * https://upsource.jetbrains.com/IDEA/file/HEAD/community/python/rest/src/com/jetbrains/rest/lexer/rest.flex
+  * https://upsource.jetbrains.com/IDEA/file/HEAD/community/python/src/com/jetbrains/python/buildout/config/lexer/buildout.cfg.flex
+  * https://upsource.jetbrains.com/IDEA/file/HEAD/community/python/src/com/jetbrains/python/lexer/Python.flex
+  * https://upsource.jetbrains.com/IDEA/file/HEAD/community/python/src/com/jetbrains/python/psi/types/PyType.flex
+  * https://upsource.jetbrains.com/IDEA/file/HEAD/community/RegExpSupport/src/org/intellij/lang/regexp/regexp-lexer.flex
+  * https://upsource.jetbrains.com/IDEA/file/HEAD/community/xml/xml-psi-impl/src/com/intellij/lexer/_DtdLexer.flex
+  * https://upsource.jetbrains.com/IDEA/file/HEAD/community/xml/xml-psi-impl/src/com/intellij/lexer/_HtmlLexer.flex
+  * https://upsource.jetbrains.com/IDEA/file/HEAD/community/xml/xml-psi-impl/src/com/intellij/lexer/_XmlLexer.flex
 
 ### json-simple parser (https://github.com/fangyidong/json-simple)
 
