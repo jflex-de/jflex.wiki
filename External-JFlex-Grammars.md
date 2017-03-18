@@ -2,50 +2,50 @@ Below is a list of known JFlex scanner specifications that are not included in J
   
 ### Lucene (http://lucene.apache.org/core)
 
-  * http://svn.apache.org/repos/asf/lucene/dev/trunk/lucene/analysis/common/src/java/org/apache/lucene/analysis/standard/StandardTokenizerImpl.jflex
-  * http://svn.apache.org/repos/asf/lucene/dev/trunk/lucene/analysis/common/src/java/org/apache/lucene/analysis/standard/UAX29URLEmailTokenizerImpl.jflex
-  * http://svn.apache.org/repos/asf/lucene/dev/trunk/lucene/analysis/common/src/java/org/apache/lucene/analysis/standard/ClassicTokenizerImpl.jflex
-  * http://svn.apache.org/repos/asf/lucene/dev/trunk/lucene/analysis/common/src/java/org/apache/lucene/analysis/charfilter/HTMLStripCharFilter.jflex
+  * [StandardTokenizerImpl.jflex](http://svn.apache.org/repos/asf/lucene/dev/trunk/lucene/analysis/common/src/java/org/apache/lucene/analysis/standard/StandardTokenizerImpl.jflex)
+  * [URLEmailTokenizerImpl.jflex](http://svn.apache.org/repos/asf/lucene/dev/trunk/lucene/analysis/common/src/java/org/apache/lucene/analysis/standard/UAX29URLEmailTokenizerImpl.jflex)
+  * [ClassicTokenizerImpl.jflex](http://svn.apache.org/repos/asf/lucene/dev/trunk/lucene/analysis/common/src/java/org/apache/lucene/analysis/standard/ClassicTokenizerImpl.jflex)
+  * [HTMLStripCharFilter.jflex](http://svn.apache.org/repos/asf/lucene/dev/trunk/lucene/analysis/common/src/java/org/apache/lucene/analysis/charfilter/HTMLStripCharFilter.jflex)
 
 ### idea-jflex (https://github.com/jflex-de/idea-jflex/)
 
-  * https://github.com/jflex-de/idea-jflex/blob/master/src/org/intellij/lang/jflex/lexer/JFlex.flex
+  * [JFlex.flex](https://github.com/jflex-de/idea-jflex/blob/master/src/org/intellij/lang/jflex/lexer/JFlex.flex)
 
 ### JetBrains IntelliJ IDEA Community Edition (http://www.jetbrains.org/)
 
-  * https://upsource.jetbrains.com/IDEA/file/HEAD/community/java/java-impl/src/com/intellij/spi/parsing/_SPILexer.flex
-  * https://upsource.jetbrains.com/IDEA/file/HEAD/community/java/java-psi-impl/src/com/intellij/lang/java/lexer/_JavaDocLexer.flex
-  * https://upsource.jetbrains.com/IDEA/file/HEAD/community/java/java-psi-impl/src/com/intellij/lang/java/lexer/_JavaLexer.flex
-  * https://upsource.jetbrains.com/IDEA/file/HEAD/community/platform/lang-impl/src/com/intellij/codeInsight/template/impl/TemplateTextLexer.flex
-  * https://upsource.jetbrains.com/IDEA/file/HEAD/community/platform/lang-impl/src/com/intellij/codeInsight/template/impl/_MacroLexer.flex
-  * https://upsource.jetbrains.com/IDEA/file/HEAD/community/platform/lang-impl/src/com/intellij/ide/fileTemplates/impl/FileTemplateTextLexer.flex
-  * https://upsource.jetbrains.com/IDEA/file/HEAD/community/platform/lang-impl/src/com/intellij/psi/search/scope/packageSet/lexer/_ScopesLexer.flex
-  * https://upsource.jetbrains.com/IDEA/file/HEAD/community/plugins/groovy/groovy-psi/src/org/jetbrains/plugins/groovy/lang/groovydoc/lexer/gdoc.flex
-  * https://upsource.jetbrains.com/IDEA/file/HEAD/community/plugins/groovy/groovy-psi/src/org/jetbrains/plugins/groovy/lang/lexer/groovy.flex
-  * https://upsource.jetbrains.com/IDEA/file/HEAD/community/plugins/properties/src/com/intellij/lang/properties/parsing/Properties.flex
-  * https://upsource.jetbrains.com/IDEA/file/HEAD/community/plugins/tasks/tasks-core/jira/src/com/intellij/tasks/jira/jql/JqlLexer.flex
-  * https://upsource.jetbrains.com/IDEA/file/HEAD/community/plugins/xpath/xpath-lang/src/org/intellij/lang/xpath/xpath-lexer.flex
-  * https://upsource.jetbrains.com/IDEA/file/HEAD/community/python/rest/src/com/jetbrains/rest/lexer/rest.flex
-  * https://upsource.jetbrains.com/IDEA/file/HEAD/community/python/src/com/jetbrains/python/buildout/config/lexer/buildout.cfg.flex
-  * https://upsource.jetbrains.com/IDEA/file/HEAD/community/python/src/com/jetbrains/python/lexer/Python.flex
-  * https://upsource.jetbrains.com/IDEA/file/HEAD/community/python/src/com/jetbrains/python/psi/types/PyType.flex
-  * https://upsource.jetbrains.com/IDEA/file/HEAD/community/RegExpSupport/src/org/intellij/lang/regexp/regexp-lexer.flex
-  * https://upsource.jetbrains.com/IDEA/file/HEAD/community/xml/xml-psi-impl/src/com/intellij/lexer/_DtdLexer.flex
-  * https://upsource.jetbrains.com/IDEA/file/HEAD/community/xml/xml-psi-impl/src/com/intellij/lexer/_HtmlLexer.flex
-  * https://upsource.jetbrains.com/IDEA/file/HEAD/community/xml/xml-psi-impl/src/com/intellij/lexer/_XmlLexer.flex
+  * [_SPILexer.flex](https://upsource.jetbrains.com/IDEA/file/HEAD/community/java/java-impl/src/com/intellij/spi/parsing/_SPILexer.flex)
+  * [_JavaDocLexer.flex](https://upsource.jetbrains.com/IDEA/file/HEAD/community/java/java-psi-impl/src/com/intellij/lang/java/lexer/_JavaDocLexer.flex)
+  * [_JavaLexer.flex](https://upsource.jetbrains.com/IDEA/file/HEAD/community/java/java-psi-impl/src/com/intellij/lang/java/lexer/_JavaLexer.flex)
+  * [TemplateTextLexer.flex](https://upsource.jetbrains.com/IDEA/file/HEAD/community/platform/lang-impl/src/com/intellij/codeInsight/template/impl/TemplateTextLexer.flex)
+  * [_MacroLexer.flex](https://upsource.jetbrains.com/IDEA/file/HEAD/community/platform/lang-impl/src/com/intellij/codeInsight/template/impl/_MacroLexer.flex)
+  * [FileTemplateTextLexer.flex](https://upsource.jetbrains.com/IDEA/file/HEAD/community/platform/lang-impl/src/com/intellij/ide/fileTemplates/impl/FileTemplateTextLexer.flex)
+  * [_ScopesLexer.flex](https://upsource.jetbrains.com/IDEA/file/HEAD/community/platform/lang-impl/src/com/intellij/psi/search/scope/packageSet/lexer/_ScopesLexer.flex)
+  * [gdoc.flex](https://upsource.jetbrains.com/IDEA/file/HEAD/community/plugins/groovy/groovy-psi/src/org/jetbrains/plugins/groovy/lang/groovydoc/lexer/gdoc.flex)
+  * [groovy.flex](https://upsource.jetbrains.com/IDEA/file/HEAD/community/plugins/groovy/groovy-psi/src/org/jetbrains/plugins/groovy/lang/lexer/groovy.flex)
+  * [Properties.flex](https://upsource.jetbrains.com/IDEA/file/HEAD/community/plugins/properties/src/com/intellij/lang/properties/parsing/Properties.flex)
+  * [JqlLexer.flex](https://upsource.jetbrains.com/IDEA/file/HEAD/community/plugins/tasks/tasks-core/jira/src/com/intellij/tasks/jira/jql/JqlLexer.flex)
+  * [lexer.flex](https://upsource.jetbrains.com/IDEA/file/HEAD/community/plugins/xpath/xpath-lang/src/org/intellij/lang/xpath/xpath-lexer.flex)
+  * [rest.flex](https://upsource.jetbrains.com/IDEA/file/HEAD/community/python/rest/src/com/jetbrains/rest/lexer/rest.flex)
+  * [cfg.flex](https://upsource.jetbrains.com/IDEA/file/HEAD/community/python/src/com/jetbrains/python/buildout/config/lexer/buildout.cfg.flex)
+  * [Python.flex](https://upsource.jetbrains.com/IDEA/file/HEAD/community/python/src/com/jetbrains/python/lexer/Python.flex)
+  * [PyType.flex](https://upsource.jetbrains.com/IDEA/file/HEAD/community/python/src/com/jetbrains/python/psi/types/PyType.flex)
+  * [lexer.flex](https://upsource.jetbrains.com/IDEA/file/HEAD/community/RegExpSupport/src/org/intellij/lang/regexp/regexp-lexer.flex)
+  * [_DtdLexer.flex](https://upsource.jetbrains.com/IDEA/file/HEAD/community/xml/xml-psi-impl/src/com/intellij/lexer/_DtdLexer.flex)
+  * [_HtmlLexer.flex](https://upsource.jetbrains.com/IDEA/file/HEAD/community/xml/xml-psi-impl/src/com/intellij/lexer/_HtmlLexer.flex)
+  * [_XmlLexer.flex](https://upsource.jetbrains.com/IDEA/file/HEAD/community/xml/xml-psi-impl/src/com/intellij/lexer/_XmlLexer.flex)
 
 ### json-simple parser (https://github.com/fangyidong/json-simple)
 
-  * https://github.com/fangyidong/json-simple/blob/master/doc/json.lex
+  * [json.lex](https://github.com/fangyidong/json-simple/blob/master/doc/json.lex)
 
 ### Schedulix (https://github.com/schedulix/schedulix)
 
-  * https://github.com/schedulix/schedulix/blob/master/src/server/parser/cmdline/CmdLineScanner.jlex
-  * https://github.com/schedulix/schedulix/blob/master/src/server/parser/Scanner.jlex
-  * https://github.com/schedulix/schedulix/blob/master/src/server/parser/triggerexpr/ExprScanner.jlex
-  * https://github.com/schedulix/schedulix/blob/master/src/shell/MiniScanner.jlex
-  * https://github.com/schedulix/schedulix/blob/master/src/tools/MiniParse.jlex
-  * https://github.com/schedulix/schedulix/blob/master/src/tools/Scanner.jlex
+  * [CmdLineScanner.jlex](https://github.com/schedulix/schedulix/blob/master/src/server/parser/cmdline/CmdLineScanner.jlex)
+  * [Scanner.jlex](https://github.com/schedulix/schedulix/blob/master/src/server/parser/Scanner.jlex)
+  * [ExprScanner.jlex](https://github.com/schedulix/schedulix/blob/master/src/server/parser/triggerexpr/ExprScanner.jlex)
+  * [MiniScanner.jlex](https://github.com/schedulix/schedulix/blob/master/src/shell/MiniScanner.jlex)
+  * [MiniParse.jlex](https://github.com/schedulix/schedulix/blob/master/src/tools/MiniParse.jlex)
+  * [Scanner.jlex](https://github.com/schedulix/schedulix/blob/master/src/tools/Scanner.jlex)
 
 ### Jsyntaxpane (http://code.google.com/p/jsyntaxpane/)
 
@@ -55,8 +55,8 @@ Look for *.flex files:
 
 ### J-ISIS (http://kenai.com/projects/j-isis)
 
-  * This one seems to have disappeared after revision 68: http://kenai.com/projects/j-isis/sources/subversion/content/jisis-core/src/org/unesco/jisis/corelib/pft/FmtScanner.flex?rev=68 
-  * http://kenai.com/projects/j-isis/sources/subversion/content/Search%20Engine/src/org/unesco/jisis/core/searchengine/SchScanner.flex 
+  * This one seems to have disappeared after revision 68: [FmtScanner.flex](http://kenai.com/projects/j-isis/sources/subversion/content/jisis-core/src/org/unesco/jisis/corelib/pft/FmtScanner.flex?rev=68) 
+  * [SchScanner.flex](http://kenai.com/projects/j-isis/sources/subversion/content/Search%20Engine/src/org/unesco/jisis/core/searchengine/SchScanner.flex)
 
 ### RSyntaxTextArea (http://fifesoft.com/rsyntaxtextarea/)
 
@@ -76,24 +76,26 @@ Look for *.jflex files:
 
 ### OstermillerUtil Java Utilities (http://ostermiller.org/utils/)
 
-  * UberProperties lexer: http://ostermiller.org/utils/PropertiesLexer.lex.html 
+  * UberProperties lexer: [PropertiesLexer.lex](http://ostermiller.org/utils/PropertiesLexer.lex.html) 
 
 ### OpenGrok (http://opengrok.github.io/OpenGrok/)
 
-Look in each (sub)directory for *.lex files:
+  * [All .lex files in project](https://github.com/OpenGrok/OpenGrok/search?l=Lex&q=extension%3Alex&type=Code&utf8=%E2%9C%93)
+
+Alternatively look in each (sub)directory for *.lex files:
  
   * https://github.com/OpenGrok/OpenGrok/tree/master/src/org/opensolaris/opengrok/analysis/
   * https://github.com/OpenGrok/OpenGrok/tree/master/src/org/opensolaris/opengrok/search/context/ 
 
 ### Weka (http://www.cs.waikato.ac.nz/ml/weka/)
 
-  * https://svn.cms.waikato.ac.nz/svn/weka/trunk/weka/src/main/java/weka/core/json/Scanner.jflex 
-  * https://svn.cms.waikato.ac.nz/svn/weka/trunk/weka/src/main/java/weka/core/mathematicalexpression/Scanner.jflex 
-  * https://svn.cms.waikato.ac.nz/svn/weka/trunk/weka/src/main/java/weka/filters/unsupervised/instance/subsetbyexpression/Scanner.jflex 
+  * [Scanner.jflex](https://svn.cms.waikato.ac.nz/svn/weka/trunk/weka/src/main/java/weka/core/json/Scanner.jflex)
+  * [Scanner.jflex](https://svn.cms.waikato.ac.nz/svn/weka/trunk/weka/src/main/java/weka/core/mathematicalexpression/Scanner.jflex)
+  * [Scanner.jflex](https://svn.cms.waikato.ac.nz/svn/weka/trunk/weka/src/main/java/weka/filters/unsupervised/instance/subsetbyexpression/Scanner.jflex)
 
 ### Article: "Converting MIF to XML - Java Version"
 
-  * http://left.subtree.org/2007/01/31/converting-mif-to-xml-java-version/ 
+  * [Article](http://qnot.org/2007/02/01/converting-mif-to-xml---java-version/)
 
 ### Article: "Handling Uncommon File Formats - Introducing Lexers"
 
