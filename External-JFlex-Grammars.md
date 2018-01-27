@@ -47,16 +47,15 @@ Below is a list of known JFlex scanner specifications that are not included in J
   * [MiniParse.jlex](https://github.com/schedulix/schedulix/blob/master/src/tools/MiniParse.jlex)
   * [Scanner.jlex](https://github.com/schedulix/schedulix/blob/master/src/tools/Scanner.jlex)
 
-### Jsyntaxpane (http://code.google.com/p/jsyntaxpane/)
+### Jsyntaxpane (https://github.com/nordfalk/jsyntaxpane , fork of http://code.google.com/p/jsyntaxpane/)
 
 Look for *.flex files: 
 
-  * http://code.google.com/p/jsyntaxpane/source/browse/trunk/src/main/jflex/jsyntaxpane/lexers/ 
+  * https://github.com/nordfalk/jsyntaxpane/tree/master/jsyntaxpane/src/main/jflex/jsyntaxpane/lexers
 
-### J-ISIS (http://kenai.com/projects/j-isis)
+### J-ISIS (https://github.com/J-ISIS)
 
-  * This one seems to have disappeared after revision 68: [FmtScanner.flex](http://kenai.com/projects/j-isis/sources/subversion/content/jisis-core/src/org/unesco/jisis/corelib/pft/FmtScanner.flex?rev=68) 
-  * [SchScanner.flex](http://kenai.com/projects/j-isis/sources/subversion/content/Search%20Engine/src/org/unesco/jisis/core/searchengine/SchScanner.flex)
+  * [SchScanner.flex](https://github.com/J-ISIS/jisis/blob/master/Search%20Engine/src/org/unesco/jisis/core/searchengine/SchScanner.flex)
 
 ### RSyntaxTextArea (http://fifesoft.com/rsyntaxtextarea/)
 
