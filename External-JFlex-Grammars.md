@@ -2,7 +2,7 @@ Below is a list of known JFlex scanner specifications that are not included in J
   
 ### Lucene (http://lucene.apache.org/core)
 
-  * [StandardTokenizerImpl.jflex] (https://git-wip-us.apache.org/repos/asf?p=lucene-solr.git;a=blob;f=lucene/core/src/java/org/apache/lucene/analysis/standard/StandardTokenizerImpl.jflex)
+  * [StandardTokenizerImpl.jflex](https://git-wip-us.apache.org/repos/asf?p=lucene-solr.git;a=blob;f=lucene/core/src/java/org/apache/lucene/analysis/standard/StandardTokenizerImpl.jflex)
   * [UAX29URLEmailTokenizerImpl.jflex](https://git-wip-us.apache.org/repos/asf?p=lucene-solr.git;a=blob;f=lucene/analysis/common/src/java/org/apache/lucene/analysis/standard/UAX29URLEmailTokenizerImpl.jflex)
   * [ClassicTokenizerImpl.jflex](https://git-wip-us.apache.org/repos/asf?p=lucene-solr.git;a=blob;f=lucene/analysis/common/src/java/org/apache/lucene/analysis/standard/ClassicTokenizerImpl.jflex)
   * [HTMLStripCharFilter.jflex](https://git-wip-us.apache.org/repos/asf?p=lucene-solr.git;a=blob;f=lucene/analysis/common/src/java/org/apache/lucene/analysis/charfilter/HTMLStripCharFilter.jflex)
