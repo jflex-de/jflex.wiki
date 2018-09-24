@@ -74,24 +74,9 @@ Text highlighting for many programming languages.
   * [YamlLexer.flex](https://cs.corp.google.com/piper///depot/google3/third_party/djinni/intellij-plugin/src/com/dropbox/djinni/ideaplugin/YamlLexer.flex). A lexer definition for yml files.
 
 
-### Schedulix (https://github.com/schedulix/schedulix)
-
-  * [CmdLineScanner.jlex](https://github.com/schedulix/schedulix/blob/master/src/server/parser/cmdline/CmdLineScanner.jlex)
-  * [Scanner.jlex](https://github.com/schedulix/schedulix/blob/master/src/server/parser/Scanner.jlex)
-  * [ExprScanner.jlex](https://github.com/schedulix/schedulix/blob/master/src/server/parser/triggerexpr/ExprScanner.jlex)
-  * [MiniScanner.jlex](https://github.com/schedulix/schedulix/blob/master/src/shell/MiniScanner.jlex)
-  * [MiniParse.jlex](https://github.com/schedulix/schedulix/blob/master/src/tools/MiniParse.jlex)
-  * [Scanner.jlex](https://github.com/schedulix/schedulix/blob/master/src/tools/Scanner.jlex)
-
 ### J-ISIS (https://github.com/J-ISIS)
 
   * [SchScanner.flex](https://github.com/J-ISIS/jisis/blob/master/Search%20Engine/src/org/unesco/jisis/core/searchengine/SchScanner.flex)
-
-### RSyntaxTextArea (http://fifesoft.com/rsyntaxtextarea/)
-
-Look for *.flex files: 
-
-  * http://svn.fifesoft.com/viewvc-1.0.5/bin/cgi/viewvc.cgi/RSyntaxTextArea/trunk/src/org/fife/ui/rsyntaxtextarea/modes/?root=RSyntaxTextArea 
 
 ### JAMWiki (http://jamwiki.org)
 
@@ -112,6 +97,20 @@ Alternatively look in each (sub)directory for *.lex files:
   * https://github.com/OpenGrok/OpenGrok/tree/master/src/org/opensolaris/opengrok/analysis/
   * https://github.com/OpenGrok/OpenGrok/tree/master/src/org/opensolaris/opengrok/search/context/ 
 
+### RSyntaxTextArea (http://fifesoft.com/rsyntaxtextarea/)
+
+Look for *.flex files: 
+
+  * http://svn.fifesoft.com/viewvc-1.0.5/bin/cgi/viewvc.cgi/RSyntaxTextArea/trunk/src/org/fife/ui/rsyntaxtextarea/modes/?root=RSyntaxTextArea 
+
+### Schedulix (https://github.com/schedulix/schedulix)
+
+  * [CmdLineScanner.jlex](https://github.com/schedulix/schedulix/blob/master/src/server/parser/cmdline/CmdLineScanner.jlex)
+  * [Scanner.jlex](https://github.com/schedulix/schedulix/blob/master/src/server/parser/Scanner.jlex)
+  * [ExprScanner.jlex](https://github.com/schedulix/schedulix/blob/master/src/server/parser/triggerexpr/ExprScanner.jlex)
+  * [MiniScanner.jlex](https://github.com/schedulix/schedulix/blob/master/src/shell/MiniScanner.jlex)
+  * [MiniParse.jlex](https://github.com/schedulix/schedulix/blob/master/src/tools/MiniParse.jlex)
+  * [Scanner.jlex](https://github.com/schedulix/schedulix/blob/master/src/tools/Scanner.jlex)
 
 ## Articles and examples
 
