@@ -40,7 +40,7 @@ Below is a list of known JFlex scanner specifications that are not included in J
 
 ### json-simple parser (https://github.com/fangyidong/json-simple)
 
-  * [json.lex](https://github.com/fangyidong/json-simple/blob/master/doc/json.lex)
+  * [json.lex](https://github.com/fangyidong/json-simple/blob/master/doc/json.lex) A lexer definition for JavaScript Json format.
 
 ### Schedulix (https://github.com/schedulix/schedulix)
 
