@@ -43,6 +43,12 @@ A IntelliJ plugin for Flex files.
   * [_HtmlLexer.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/xml/xml-psi-impl/src/com/intellij/lexer/_HtmlLexer.flex)
   * [_XmlLexer.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/xml/xml-psi-impl/src/com/intellij/lexer/_XmlLexer.flex)
 
+### Jsyntaxpane (https://github.com/nordfalk/jsyntaxpane)
+
+Text highlighting for many programming languages.
+
+  * https://github.com/nordfalk/jsyntaxpane/tree/master/jsyntaxpane/src/main/jflex/jsyntaxpane/lexers
+
 ### json-simple parser (https://github.com/fangyidong/json-simple)
 
   * [json.lex](https://github.com/fangyidong/json-simple/blob/master/doc/json.lex) A lexer definition for JavaScript Json format.
@@ -75,12 +81,6 @@ A IntelliJ plugin for Flex files.
   * [MiniScanner.jlex](https://github.com/schedulix/schedulix/blob/master/src/shell/MiniScanner.jlex)
   * [MiniParse.jlex](https://github.com/schedulix/schedulix/blob/master/src/tools/MiniParse.jlex)
   * [Scanner.jlex](https://github.com/schedulix/schedulix/blob/master/src/tools/Scanner.jlex)
-
-### Jsyntaxpane (https://github.com/nordfalk/jsyntaxpane)
-
-Look for *.flex files: 
-
-  * https://github.com/nordfalk/jsyntaxpane/tree/master/jsyntaxpane/src/main/jflex/jsyntaxpane/lexers
 
 ### J-ISIS (https://github.com/J-ISIS)
 
