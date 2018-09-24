@@ -1,11 +1,10 @@
 Below is a list of known JFlex scanner specifications that are not included in JFlex's source tree. 
 
-## Real-life implementations
+## Featured projects
 
-### djinni
-  * [YamlLexer.flex)](https://cs.corp.google.com/piper///depot/google3/third_party/djinni/intellij-plugin/src/com/dropbox/djinni/ideaplugin/YamlLexer.flex). A lexer definition for yml files.
+### Apache Lucene (http://lucene.apache.org/core)
 
-### Lucene (http://lucene.apache.org/core)
+A high-performance, full-featured text search engine.
 
   * [StandardTokenizerImpl.jflex](https://git-wip-us.apache.org/repos/asf?p=lucene-solr.git;a=blob;f=lucene/core/src/java/org/apache/lucene/analysis/standard/StandardTokenizerImpl.jflex)
   * [UAX29URLEmailTokenizerImpl.jflex](https://git-wip-us.apache.org/repos/asf?p=lucene-solr.git;a=blob;f=lucene/analysis/common/src/java/org/apache/lucene/analysis/standard/UAX29URLEmailTokenizerImpl.jflex)
@@ -14,7 +13,10 @@ Below is a list of known JFlex scanner specifications that are not included in J
 
 ### idea-jflex (https://github.com/jflex-de/idea-jflex/)
 
+A IntelliJ plugin for Flex files.
+
   * [JFlex.flex](https://github.com/jflex-de/idea-jflex/blob/master/src/org/intellij/lang/jflex/lexer/JFlex.flex)
+
 
 ### JetBrains IntelliJ IDEA Community Edition (http://www.jetbrains.org/)
 
@@ -49,6 +51,22 @@ Below is a list of known JFlex scanner specifications that are not included in J
 
   * [negrapenn.flex](https://github.com/stanfordnlp/CoreNLP/blob/master/src/edu/stanford/nlp/trees/international/negra/negrapenn.flex)  A lexer for the Penn Treebank-style context-free version of the [NEGRA corpus](http://www.coli.uni-saarland.de/projects/sfb378/negra-corpus/negra-corpus.html).
 
+### Weka (http://www.cs.waikato.ac.nz/ml/weka/)
+
+  * [Scanner.jflex](https://svn.cms.waikato.ac.nz/svn/weka/trunk/weka/src/main/java/weka/core/json/Scanner.jflex)
+  * [Scanner.jflex](https://svn.cms.waikato.ac.nz/svn/weka/trunk/weka/src/main/java/weka/core/mathematicalexpression/Scanner.jflex)
+  * [Scanner.jflex](https://svn.cms.waikato.ac.nz/svn/weka/trunk/weka/src/main/java/weka/filters/unsupervised/instance/subsetbyexpression/Scanner.jflex)
+
+## Other implementations
+
+### Arboreal XML browser (http://archimedes.fas.harvard.edu/arboreal/)
+
+  * Several JFlex scanner specifications (*.lex files) are included in the source code tar.gz, in the root of the tree. 
+
+### djinni
+  * [YamlLexer.flex](https://cs.corp.google.com/piper///depot/google3/third_party/djinni/intellij-plugin/src/com/dropbox/djinni/ideaplugin/YamlLexer.flex). A lexer definition for yml files.
+
+
 ### Schedulix (https://github.com/schedulix/schedulix)
 
   * [CmdLineScanner.jlex](https://github.com/schedulix/schedulix/blob/master/src/server/parser/cmdline/CmdLineScanner.jlex)
@@ -58,7 +76,7 @@ Below is a list of known JFlex scanner specifications that are not included in J
   * [MiniParse.jlex](https://github.com/schedulix/schedulix/blob/master/src/tools/MiniParse.jlex)
   * [Scanner.jlex](https://github.com/schedulix/schedulix/blob/master/src/tools/Scanner.jlex)
 
-### Jsyntaxpane (https://github.com/nordfalk/jsyntaxpane , fork of http://code.google.com/p/jsyntaxpane/)
+### Jsyntaxpane (https://github.com/nordfalk/jsyntaxpane)
 
 Look for *.flex files: 
 
@@ -80,10 +98,6 @@ Look for *.jflex files:
 
   * https://sourceforge.net/p/jamwiki/svn/HEAD/tree/wiki/trunk/jamwiki-core/src/main/jflex/
 
-### Arboreal XML browser (http://archimedes.fas.harvard.edu/arboreal/)
-
-  * Several JFlex scanner specifications (*.lex files) are included in the source code tar.gz, in the root of the tree. 
-
 ### OstermillerUtil Java Utilities (http://ostermiller.org/utils/)
 
   * UberProperties lexer: [PropertiesLexer.lex](http://ostermiller.org/utils/PropertiesLexer.lex.html) 
@@ -97,11 +111,6 @@ Alternatively look in each (sub)directory for *.lex files:
   * https://github.com/OpenGrok/OpenGrok/tree/master/src/org/opensolaris/opengrok/analysis/
   * https://github.com/OpenGrok/OpenGrok/tree/master/src/org/opensolaris/opengrok/search/context/ 
 
-### Weka (http://www.cs.waikato.ac.nz/ml/weka/)
-
-  * [Scanner.jflex](https://svn.cms.waikato.ac.nz/svn/weka/trunk/weka/src/main/java/weka/core/json/Scanner.jflex)
-  * [Scanner.jflex](https://svn.cms.waikato.ac.nz/svn/weka/trunk/weka/src/main/java/weka/core/mathematicalexpression/Scanner.jflex)
-  * [Scanner.jflex](https://svn.cms.waikato.ac.nz/svn/weka/trunk/weka/src/main/java/weka/filters/unsupervised/instance/subsetbyexpression/Scanner.jflex)
 
 ## Articles and examples
 
