@@ -42,6 +42,10 @@ Below is a list of known JFlex scanner specifications that are not included in J
 
   * [json.lex](https://github.com/fangyidong/json-simple/blob/master/doc/json.lex) A lexer definition for JavaScript Json format.
 
+### Standford NLP
+
+  * [negrapenn.flex](https://github.com/stanfordnlp/CoreNLP/blob/master/src/edu/stanford/nlp/trees/international/negra/negrapenn.flex)  A lexer for the Penn Treebank-style context-free version of the [NEGRA corpus](http://www.coli.uni-saarland.de/projects/sfb378/negra-corpus/negra-corpus.html).
+
 ### Schedulix (https://github.com/schedulix/schedulix)
 
   * [CmdLineScanner.jlex](https://github.com/schedulix/schedulix/blob/master/src/server/parser/cmdline/CmdLineScanner.jlex)
