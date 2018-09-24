@@ -53,7 +53,7 @@ Text highlighting for many programming languages.
 
   * [json.lex](https://github.com/fangyidong/json-simple/blob/master/doc/json.lex) A lexer definition for JavaScript Json format.
 
-### Standford NLP
+### Standford NLP (https://stanfordnlp.github.io/CoreNLP/)
 
   * [negrapenn.flex](https://github.com/stanfordnlp/CoreNLP/blob/master/src/edu/stanford/nlp/trees/international/negra/negrapenn.flex)  A lexer for the Penn Treebank-style context-free version of the [NEGRA corpus](http://www.coli.uni-saarland.de/projects/sfb378/negra-corpus/negra-corpus.html).
   * [WhitespaceLexer.flex](https://github.com/stanfordnlp/CoreNLP/blob/master/src/edu/stanford/nlp/process/WhitespaceLexer.flex) A very simple white-space lexer.
