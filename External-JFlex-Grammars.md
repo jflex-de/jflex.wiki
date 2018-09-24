@@ -1,4 +1,6 @@
 Below is a list of known JFlex scanner specifications that are not included in JFlex's source tree. 
+
+## Real-life implementations
   
 ### Lucene (http://lucene.apache.org/core)
 
@@ -91,6 +93,8 @@ Alternatively look in each (sub)directory for *.lex files:
   * [Scanner.jflex](https://svn.cms.waikato.ac.nz/svn/weka/trunk/weka/src/main/java/weka/core/json/Scanner.jflex)
   * [Scanner.jflex](https://svn.cms.waikato.ac.nz/svn/weka/trunk/weka/src/main/java/weka/core/mathematicalexpression/Scanner.jflex)
   * [Scanner.jflex](https://svn.cms.waikato.ac.nz/svn/weka/trunk/weka/src/main/java/weka/filters/unsupervised/instance/subsetbyexpression/Scanner.jflex)
+
+## Articles and examples
 
 ### Article: "Converting MIF to XML - Java Version"
 
