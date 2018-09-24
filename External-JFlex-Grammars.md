@@ -15,6 +15,8 @@ Below is a list of known JFlex scanner specifications that are not included in J
 
 ### JetBrains IntelliJ IDEA Community Edition (http://www.jetbrains.org/)
 
+**N.B.** IntelliJ uses a forked version of JFlex. See [issue #199](https://github.com/jflex-de/jflex/issues/199) for details.
+
   * [_SPILexer.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/java/java-impl/src/com/intellij/spi/parsing/_SPILexer.flex)
   * [_JavaDocLexer.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/java/java-psi-impl/src/com/intellij/lang/java/lexer/_JavaDocLexer.flex)
   * [_JavaLexer.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/java/java-psi-impl/src/com/intellij/lang/java/lexer/_JavaLexer.flex)
