@@ -1,7 +1,10 @@
 Below is a list of known JFlex scanner specifications that are not included in JFlex's source tree. 
 
 ## Real-life implementations
-  
+
+### djinni
+  * [YamlLexer.flex)](https://cs.corp.google.com/piper///depot/google3/third_party/djinni/intellij-plugin/src/com/dropbox/djinni/ideaplugin/YamlLexer.flex). A lexer definition for yml files.
+
 ### Lucene (http://lucene.apache.org/core)
 
   * [StandardTokenizerImpl.jflex](https://git-wip-us.apache.org/repos/asf?p=lucene-solr.git;a=blob;f=lucene/core/src/java/org/apache/lucene/analysis/standard/StandardTokenizerImpl.jflex)
