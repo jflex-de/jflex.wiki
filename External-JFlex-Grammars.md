@@ -120,6 +120,3 @@ Look for *.flex files:
 
   * See .zip file from link "in this file": http://www.javaranch.com/journal/2008/04/Journal200804.jsp#a4 
 
-### Article: "Analizador léxico, sintáctico y semántico con JFlex y CUP"
-
-  * http://crysol.org/es/node/819 
