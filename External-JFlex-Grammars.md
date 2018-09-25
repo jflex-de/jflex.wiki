@@ -99,7 +99,7 @@ Alternatively look in each (sub)directory for *.lex files:
 
 Look for *.flex files: 
 
-  * http://svn.fifesoft.com/viewvc-1.0.5/bin/cgi/viewvc.cgi/RSyntaxTextArea/trunk/src/org/fife/ui/rsyntaxtextarea/modes/?root=RSyntaxTextArea 
+  * https://github.com/bobbylight/RSyntaxTextArea/tree/master/RSyntaxTextArea/src/main/java/org/fife/ui/rsyntaxtextarea/modes
 
 ### Schedulix (https://github.com/schedulix/schedulix)
 
