@@ -1,8 +1,17 @@
 # General prerequisites
 
-* JDK 6
-* Maven 3
+* JDK 7
 * git
+* internet connection
+
+# How to develop with IntelliJ IDEA
+
+Prerequisite:
+* Maven plugin
+
+1. **File** > **Project from Version Control** > **Git**
+2. Enter **Git repository URL:** `https://github.com/jflex-de/jflex.git`
+3. Run action **Reimport All Maven Projects**
 
 # How to develop with Eclipse Luna?
 
@@ -31,4 +40,4 @@ It's important to
 2. Open Properties for `jflex`
 3. In *Java Build Path*
   * select *Source* tab, *Add Folder…* and add `jflex/target/generated-sources/jflex`.
-  * select *Librairies* tab, *Add JARs* and add `jflex/lib/java-cup-11a.jar`
+  * select *Librairies* tab, *Add JARs* and add `jflex/lib/java-cup-11b.jar`
