@@ -6,46 +6,46 @@ Below is a list of known JFlex scanner specifications that are not included in J
 
 A high-performance, full-featured text search engine.
 
-  * [StandardTokenizerImpl.jflex](https://git-wip-us.apache.org/repos/asf?p=lucene-solr.git;a=blob;f=lucene/core/src/java/org/apache/lucene/analysis/standard/StandardTokenizerImpl.jflex)
-  * [UAX29URLEmailTokenizerImpl.jflex](https://git-wip-us.apache.org/repos/asf?p=lucene-solr.git;a=blob;f=lucene/analysis/common/src/java/org/apache/lucene/analysis/standard/UAX29URLEmailTokenizerImpl.jflex)
-  * [ClassicTokenizerImpl.jflex](https://git-wip-us.apache.org/repos/asf?p=lucene-solr.git;a=blob;f=lucene/analysis/common/src/java/org/apache/lucene/analysis/standard/ClassicTokenizerImpl.jflex)
-  * [HTMLStripCharFilter.jflex](https://git-wip-us.apache.org/repos/asf?p=lucene-solr.git;a=blob;f=lucene/analysis/common/src/java/org/apache/lucene/analysis/charfilter/HTMLStripCharFilter.jflex)
+  * [StandardTokenizerImpl.jflex](https://git-wip-us.apache.org/repos/asf?p=lucene-solr.git;a=blob;f=lucene/core/src/java/org/apache/lucene/analysis/standard/StandardTokenizerImpl.jflex) implements Word Break rules from the Unicode Text Segmentation algorithm, as specified in [Unicode Standard Annex #29](http://unicode.org/reports/tr29/)
+  * [UAX29URLEmailTokenizerImpl.jflex](https://git-wip-us.apache.org/repos/asf?p=lucene-solr.git;a=blob;f=lucene/analysis/common/src/java/org/apache/lucene/analysis/standard/UAX29URLEmailTokenizerImpl.jflex) implements Word Break rules from the Unicode Text Segmentation algorithm, as specified in [Unicode Standard Annex #29](http://unicode.org/reports/tr29/) as well as URL and e-mail addresses
+  * [ClassicTokenizerImpl.jflex](https://git-wip-us.apache.org/repos/asf?p=lucene-solr.git;a=blob;f=lucene/analysis/common/src/java/org/apache/lucene/analysis/standard/ClassicTokenizerImpl.jflex) implements the classic lucene StandardTokenizer up until v3.0 
+  * [HTMLStripCharFilter.jflex](https://git-wip-us.apache.org/repos/asf?p=lucene-solr.git;a=blob;f=lucene/analysis/common/src/java/org/apache/lucene/analysis/charfilter/HTMLStripCharFilter.jflex) a CharFilter that wraps another Reader and attempts to strip out HTML constructs.
 
 ### idea-jflex (https://github.com/jflex-de/idea-jflex/)
 
 A IntelliJ plugin for Flex files.
 
-  * [JFlex.flex](https://github.com/jflex-de/idea-jflex/blob/master/src/org/intellij/lang/jflex/lexer/JFlex.flex)
-
+  * [JFlex.flex](https://github.com/jflex-de/idea-jflex/blob/master/src/org/intellij/lang/jflex/lexer/JFlex.flex) The lexer for `.jflex` files.
 
 ### JetBrains IntelliJ IDEA Community Edition (http://www.jetbrains.org/)
 
 **N.B.** IntelliJ uses a forked version of JFlex. See [issue #199](https://github.com/jflex-de/jflex/issues/199) for details.
+
+  * [gdoc.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/plugins/groovy/groovy-psi/src/org/jetbrains/plugins/groovy/lang/groovydoc/lexer/gdoc.flex) for groovy doc
+  * [groovy.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/plugins/groovy/groovy-psi/src/org/jetbrains/plugins/groovy/lang/lexer/groovy.flex) for groovy
+  * [Properties.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/plugins/properties/src/com/intellij/lang/properties/parsing/Properties.flex) for properties files
+  * [JqlLexer.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/plugins/tasks/tasks-core/jira/src/com/intellij/tasks/jira/jql/JqlLexer.flex) for JIRA jql
+  * [xpath-lexer.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/plugins/xpath/xpath-lang/src/org/intellij/lang/xpath/xpath-lexer.flex) for XPath
+  * [FileTemplateTextLexer.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/platform/lang-impl/src/com/intellij/ide/fileTemplates/impl/FileTemplateTextLexer.flex)
+  * [rest.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/python/rest/src/com/jetbrains/rest/lexer/rest.flex)
+  * [cfg.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/python/src/com/jetbrains/python/buildout/config/lexer/buildout.cfg.flex) for config files
+  * [Python.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/python/src/com/jetbrains/python/lexer/Python.flex)for Python
+  * [PyType.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/python/src/com/jetbrains/python/psi/types/PyType.flex)
+  * [regexp-lexer.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/RegExpSupport/src/org/intellij/lang/regexp/regexp-lexer.flex) for regular expressions
 
   * [_SPILexer.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/java/java-impl/src/com/intellij/spi/parsing/_SPILexer.flex)
   * [_JavaDocLexer.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/java/java-psi-impl/src/com/intellij/lang/java/lexer/_JavaDocLexer.flex)
   * [_JavaLexer.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/java/java-psi-impl/src/com/intellij/lang/java/lexer/_JavaLexer.flex)
   * [TemplateTextLexer.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/platform/lang-impl/src/com/intellij/codeInsight/template/impl/TemplateTextLexer.flex)
   * [_MacroLexer.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/platform/lang-impl/src/com/intellij/codeInsight/template/impl/_MacroLexer.flex)
-  * [FileTemplateTextLexer.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/platform/lang-impl/src/com/intellij/ide/fileTemplates/impl/FileTemplateTextLexer.flex)
   * [_ScopesLexer.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/platform/lang-impl/src/com/intellij/psi/search/scope/packageSet/lexer/_ScopesLexer.flex)
-  * [gdoc.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/plugins/groovy/groovy-psi/src/org/jetbrains/plugins/groovy/lang/groovydoc/lexer/gdoc.flex)
-  * [groovy.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/plugins/groovy/groovy-psi/src/org/jetbrains/plugins/groovy/lang/lexer/groovy.flex)
-  * [Properties.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/plugins/properties/src/com/intellij/lang/properties/parsing/Properties.flex)
-  * [JqlLexer.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/plugins/tasks/tasks-core/jira/src/com/intellij/tasks/jira/jql/JqlLexer.flex)
-  * [lexer.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/plugins/xpath/xpath-lang/src/org/intellij/lang/xpath/xpath-lexer.flex)
-  * [rest.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/python/rest/src/com/jetbrains/rest/lexer/rest.flex)
-  * [cfg.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/python/src/com/jetbrains/python/buildout/config/lexer/buildout.cfg.flex)
-  * [Python.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/python/src/com/jetbrains/python/lexer/Python.flex)
-  * [PyType.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/python/src/com/jetbrains/python/psi/types/PyType.flex)
-  * [lexer.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/RegExpSupport/src/org/intellij/lang/regexp/regexp-lexer.flex)
   * [_DtdLexer.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/xml/xml-psi-impl/src/com/intellij/lexer/_DtdLexer.flex)
   * [_HtmlLexer.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/xml/xml-psi-impl/src/com/intellij/lexer/_HtmlLexer.flex)
   * [_XmlLexer.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/xml/xml-psi-impl/src/com/intellij/lexer/_XmlLexer.flex)
 
 ### Jsyntaxpane (https://github.com/nordfalk/jsyntaxpane)
 
-Text highlighting for many programming languages.
+Text highlighting for many programming languages: bash, C, CPP, Clojure, groovy, Java, JavaScript, Lua, Propeties, Ruby, Scala, SQL, XHTML, XML, XPath
 
   * https://github.com/nordfalk/jsyntaxpane/tree/master/jsyntaxpane/src/main/jflex/jsyntaxpane/lexers
 
