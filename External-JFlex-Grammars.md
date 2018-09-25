@@ -60,9 +60,7 @@ Text highlighting for many programming languages.
 
 ### Weka (http://www.cs.waikato.ac.nz/ml/weka/)
 
-  * [Scanner.jflex](https://svn.cms.waikato.ac.nz/svn/weka/trunk/weka/src/main/java/weka/core/json/Scanner.jflex)
-  * [Scanner.jflex](https://svn.cms.waikato.ac.nz/svn/weka/trunk/weka/src/main/java/weka/core/mathematicalexpression/Scanner.jflex)
-  * [Scanner.jflex](https://svn.cms.waikato.ac.nz/svn/weka/trunk/weka/src/main/java/weka/filters/unsupervised/instance/subsetbyexpression/Scanner.jflex)
+  * [json](https://svn.cms.waikato.ac.nz/svn/weka/trunk/weka/src/main/java/weka/core/json/Scanner.jflex)
 
 ## Other implementations
 
