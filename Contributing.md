@@ -1,4 +1,3 @@
-# Contribution
 ## Contributions are welcome
 
 JFlex is free software and contributions are welcome.
