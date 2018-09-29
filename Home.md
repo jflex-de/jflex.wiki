@@ -6,10 +6,10 @@ See http://jflex.de for the main project home page.
 
 JFlex is a flex-like lexer generator for Java with emphasis on speed and full Unicode support. It has some not so usual features like negation in regexps and nested input streams. It can also read JLex specifications unchanged.
 
-# Users
+## Users
 
 Please use the [github issue tracker](https://github.com/jflex-de/jflex/issues) for reporting problems or feature requests.
 
-# Contributors
+## Contributors
 
 Please read the [Contributing guide](Contributing).
