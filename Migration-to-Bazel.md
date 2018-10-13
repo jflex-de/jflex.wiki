@@ -1,4 +1,4 @@
-@regisd is attempting to migrate the build of JFlex from Maven to [Bazel](https://bazel.build/).
+[@regisd](https://github.com/regisd) is attempting to migrate the build of JFlex from Maven to [Bazel](https://bazel.build/).
 
 # Environnement
 
