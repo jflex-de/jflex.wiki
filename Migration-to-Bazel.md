@@ -52,6 +52,10 @@ status: hard, WIP
 - a lot of convention on the input name, the golden file name, etc.
 - handling generation failure or compilation failures as expected
 
+## uberjar
+
+status: needs investigation
+
 # Target directory structure
 
 ## Source code
