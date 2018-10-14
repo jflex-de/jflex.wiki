@@ -1,5 +1,6 @@
 [@regisd](https://github.com/regisd) is attempting to migrate the build of JFlex from Maven to [Bazel](https://bazel.build/).
 
+
 # Tasks
 ## Environnement
 
@@ -82,6 +83,8 @@ status: needs investigation
 ├── third_party                       [NEW]
 └── tools                             [REMOVED for targz]
 ```
+
+## targz distribution
 
 As a result, the targz has the following strucuture:
 ```
