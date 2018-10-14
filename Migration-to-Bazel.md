@@ -1,5 +1,13 @@
 [@regisd](https://github.com/regisd) is attempting to migrate the build of JFlex from Maven to [Bazel](https://bazel.build/).
 
+# Phases
+
+1. Maven main build system.
+   Bazel builds modules one by one.
+2. Bazel main build system.
+   Maven kept as a backup.
+3. Bazel unique build system.
+4. Optional: reorganize directory structure.
 
 # Tasks
 ## Environnement
@@ -59,7 +67,11 @@ status: needs investigation
 
 # Target directory structure
 
-## Source code
+## Source code, phases 2-3
+
+Anyone who wants to build from source clones the git repo and uses Maven.
+
+The repo looks like this:
 
 ```
 ├── bazel-*                           [REMOVED for targz]
@@ -83,6 +95,7 @@ status: needs investigation
 ├── third_party                       [NEW]
 └── tools                             [REMOVED for targz]
 ```
+
 
 ## targz distribution
 
@@ -117,4 +130,48 @@ bazel-genfiles
     ├── LexParse.java
     ├── LexScan.java
     └── sym.java
+```
+
+## Sources structure, phase 4 (optional)
+
+This is the flattest structure that works well with Maven and makes releasing the targz easy.
+```
+├── bin
+│   └── jflex.bat
+├── docs
+│   ├── grammar.md
+│   ├── intro.md
+│   └── template.tex
+├── java
+│   └── jflex
+│       ├── LexGenerator.java
+│       ├── gui
+│       ├── lexparse.flex
+│       ├── lexscan.cup
+│       ├── maven
+│       │   └── JflexMojo.java
+│       ├── testing
+│       │   └── testsuite
+│       │       └── TestRunner.java
+│       └── unicode
+│           └── UnicodeProperies.java
+├── javatests
+│   └── jflex
+│       └── testsuite
+│           └── apiprivate
+│               ├── ApiPrivateTest.java
+│               └── private.lex
+├── scripts
+│   ├── release.sh
+│   └── travis.sh
+└── third_party
+    ├── com
+    │   └── google
+    │       └── guava
+    └── java
+        └── java_cup
+            ├── java_cup-11b.jar
+            └── runtime
+                ├── ComplexSymbolFactory.java
+                └── lr_parser.java
 ```
