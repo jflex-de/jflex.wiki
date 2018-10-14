@@ -53,6 +53,9 @@ status: hard, WIP
 - handling generation failure or compilation failures as expected
 
 # Target directory structure
+
+## Source code
+
 ```
 ├── bazel-*                           [REMOVED for targz]
 ├── cup-maven-plugin                  [OBSOLETE, removed]
@@ -74,4 +77,37 @@ status: hard, WIP
 ├── lib                               [UNCHANGED]
 ├── third_party                       [NEW]
 └── tools                             [REMOVED for targz]
+```
+
+As a result, the targz has the following strucuture:
+```
+Distribution targz
+
+├── bin
+│   ├── jflex.bat
+│   └── jflex.sh
+├── docs                              [COPIED from bazel-bin]
+│   ├── manual.html
+│   └── manual.pdf
+├── examples
+├── jflex
+│   └── src                           [OK]
+├── lib                               [UNCHANGED; add jars copied from bazel-bin]
+├── third_party 
+│   ├── cup
+│   ├── com
+│   └── org                           [etc.]
+└── README.md LICENSE etc.
+```
+
+Note: for the distribution to avoid the bootstrap question, we can also copy relevant files from `bazel-genfiles`:
+```
+bazel-genfiles
+├── examples
+│   └── simple
+│       └── Yylex.java
+└── jflex
+    ├── LexParse.java
+    ├── LexScan.java
+    └── sym.java
 ```
