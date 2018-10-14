@@ -3,11 +3,15 @@
 # Phases
 
 1. Maven main build system.
-   Bazel builds modules one by one.
+   - Add Bazel BUILD on modules, one by one.
 2. Bazel main build system.
-   Maven kept as a backup.
+   - Maven kept as a backup.
+   - People who want to simply use jflex, can download the targz distribution. The targz doesn't contain java sources.
+   - People who want to build clone the git repo and use bazel.
 3. Bazel unique build system.
-4. Optional: reorganize directory structure.
+   - Remove obsolete code.
+4. Optional: reorganise directory structure.
+
 
 # Tasks
 ## Environnement
