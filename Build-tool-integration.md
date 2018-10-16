@@ -10,8 +10,8 @@ See [jflex()](https://github.com/jflex-de/jflex/tree/master/jflex/examples/third
 
 ## Gradle
 
-[gradle-plugin-jflex by jrante](https://github.com/jprante/gradle-plugin-jflex)
-[gradle-plugin-jflex by thomaslee](https://github.com/thomaslee/gradle-jflex-plugin)
+* [gradle-plugin-jflex by jrante](https://github.com/jprante/gradle-plugin-jflex)
+* [gradle-plugin-jflex by thomaslee](https://github.com/thomaslee/gradle-jflex-plugin)
 
 ## Maven
 
