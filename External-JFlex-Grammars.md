@@ -48,7 +48,7 @@ https://www.jetbrains.com/idea/
   * [_HtmlLexer.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/xml/xml-psi-impl/src/com/intellij/lexer/_HtmlLexer.flex)
   * [_XmlLexer.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/xml/xml-psi-impl/src/com/intellij/lexer/_XmlLexer.flex)
 
-### Jsyntaxpane
+### jSyntaxPane
 
 Text highlighting for many programming languages. [nordfalk/jsyntaxpane](https://github.com/nordfalk/jsyntaxpane)
 
@@ -90,14 +90,22 @@ Text highlighting for many programming languages. [nordfalk/jsyntaxpane](https:/
 
 ## Other implementations
 
-### cminor
-
-A compiler for "C minor" (a reduced version of the C progamming language) that produces AT&T assembly.
-[bdusell/cmior](https://github.com/bdusell/cminor)
 
 ### Arboreal XML browser (http://archimedes.fas.harvard.edu/arboreal/)
 
   * Several JFlex scanner specifications (*.lex files) are included in the source code tar.gz, in the root of the tree. 
+
+
+### Blendify
+
+Uses a custom grammar to describe tests.
+
+[Cris21395/Blendify](https://github.com/Cris21395/Blendify/blob/master/src/jflex_cup/lexer.lex)
+
+### cminor
+
+A compiler for "C minor" (a reduced version of the C progamming language) that produces AT&T assembly.
+[bdusell/cmior](https://github.com/bdusell/cminor)
 
 ### djinni
   * [YamlLexer.flex](https://cs.corp.google.com/piper///depot/google3/third_party/djinni/intellij-plugin/src/com/dropbox/djinni/ideaplugin/YamlLexer.flex). A lexer definition for yml files.
@@ -145,16 +153,26 @@ Look for `*.flex` files:
 
 ## Articles and examples
 
+### Github sample: calculator
+
+[PW486/calculator-compiler](https://github.com/PW486/calculator-compiler)
+
+
+### Course: opencourses "Formal Languages Compilers" (2016)
+
+  * [Course material](http://staff.polito.it/silvano.rivoira/FormalLanguagesCompilers/materials.htm) by Silvano Rivoira
+  * [opencourses/formal_languages_and_compilers](https://github.com/opencourses/formal_languages_and_compilers)
+
+### Course: Format Language and compilers
+
+[eux90/FLC](https://github.com/eux90/FLC) Solution of exams
+
 ### Github sample: Chronicles (2016)
 
 Learn how to create a new programming language and write your own compiler.
 
 [hexpheus/Chronicle](https://github.com/hexpheus/Chronicle)
 
-### Course: opencourses "Formal Languages Compilers" (2016)
-
-  * [Course material](http://staff.polito.it/silvano.rivoira/FormalLanguagesCompilers/materials.htm) by Silvano Rivoira
-  * [opencourses/formal_languages_and_compilers](https://github.com/opencourses/formal_languages_and_compilers)
 
 ### Article: "Handling Uncommon File Formats - Introducing Lexers" (2008)
 
