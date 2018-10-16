@@ -142,13 +142,20 @@ Look for `*.flex` files:
   * [MiniParse.jlex](https://github.com/schedulix/schedulix/blob/master/src/tools/MiniParse.jlex)
   * [Scanner.jlex](https://github.com/schedulix/schedulix/blob/master/src/tools/Scanner.jlex)
 
+
+
 ## Articles and examples
 
 ### Github sample: Chronicles (2016)
 
 Learn how to create a new programming language and write your own compiler.
 
-https://github.com/hexpheus/Chronicle
+[hexpheus/Chronicle](https://github.com/hexpheus/Chronicle)
+
+### Course: opencourses "Formal Languages Compilers" (2016)
+
+  * [Course material](http://staff.polito.it/silvano.rivoira/FormalLanguagesCompilers/materials.htm) by Silvano Rivoira
+  * [opencourses/formal_languages_and_compilers](https://github.com/opencourses/formal_languages_and_compilers)
 
 ### Article: "Handling Uncommon File Formats - Introducing Lexers" (2008)
 
