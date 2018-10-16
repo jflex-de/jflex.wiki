@@ -79,6 +79,12 @@ Text highlighting for many programming languages. [nordfalk/jsyntaxpane](https:/
   * [ovidiu-munteanu/JSON-Parser](https://github.com/ovidiu-munteanu/JSON-Parser/blob/master/jflex/Scanner.jflex) A well docuemnted lexer specification
   * [kimeshan/json-parer](https://github.com/kimeshan/json-parser): [Scanner.flex](https://github.com/kimeshan/json-parser/blob/master/jflex/Scanner.jflex)
 
+### minimal java
+
+Compiles Java to bytecode.
+
+[adamgemmell/minimaljava](https://github.com/adamgemmell/minimaljava)
+
 ### Standford NLP (https://stanfordnlp.github.io/CoreNLP/)
 
   * [negrapenn.flex](https://github.com/stanfordnlp/CoreNLP/blob/master/src/edu/stanford/nlp/trees/international/negra/negrapenn.flex)  A lexer for the Penn Treebank-style context-free version of the [NEGRA corpus](http://www.coli.uni-saarland.de/projects/sfb378/negra-corpus/negra-corpus.html).
