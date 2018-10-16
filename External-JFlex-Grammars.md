@@ -72,13 +72,12 @@ Text highlighting for many programming languages. [nordfalk/jsyntaxpane](https:/
   * [xml.flex](https://github.com/nordfalk/jsyntaxpane/tree/master/jsyntaxpane/src/main/jflex/jsyntaxpane/lexers/xml.flex) XML
   * [xpath.flex](https://github.com/nordfalk/jsyntaxpane/tree/master/jsyntaxpane/src/main/jflex/jsyntaxpane/lexers/xpath.flex) XPath
 
-### json-simple parser (https://github.com/fangyidong/json-simple)
+### JSON
 
-  * [json.lex](https://github.com/fangyidong/json-simple/blob/master/doc/json.lex) A lexer definition for JavaScript Json format.
-
-### json-parer (https://github.com/kimeshan/json-parser)
-
-  * json [Scanner.flex](https://github.com/kimeshan/json-parser/blob/master/jflex/Scanner.jflex)
+  * json-simple parser [fangyidong/json-simple](https://github.com/fangyidong/json-simple)
+   [json.lex](https://github.com/fangyidong/json-simple/blob/master/doc/json.lex) A lexer definition for JavaScript Json format.
+  * [ovidiu-munteanu/JSON-Parser](https://github.com/ovidiu-munteanu/JSON-Parser/blob/master/jflex/Scanner.jflex) A well docuemnted lexer specification
+  * [kimeshan/json-parer](https://github.com/kimeshan/json-parser): [Scanner.flex](https://github.com/kimeshan/json-parser/blob/master/jflex/Scanner.jflex)
 
 ### Standford NLP (https://stanfordnlp.github.io/CoreNLP/)
 
