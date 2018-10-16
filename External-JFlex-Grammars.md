@@ -2,22 +2,27 @@ Below is a list of known JFlex scanner specifications that are not included in J
 
 ## Featured projects
 
-### Apache Lucene (http://lucene.apache.org/core)
+### Apache Lucene
 
 A high-performance, full-featured text search engine.
+http://lucene.apache.org/
 
   * [StandardTokenizerImpl.jflex](https://git-wip-us.apache.org/repos/asf?p=lucene-solr.git;a=blob;f=lucene/core/src/java/org/apache/lucene/analysis/standard/StandardTokenizerImpl.jflex) implements Word Break rules from the Unicode Text Segmentation algorithm, as specified in [Unicode Standard Annex #29](http://unicode.org/reports/tr29/)
   * [UAX29URLEmailTokenizerImpl.jflex](https://git-wip-us.apache.org/repos/asf?p=lucene-solr.git;a=blob;f=lucene/analysis/common/src/java/org/apache/lucene/analysis/standard/UAX29URLEmailTokenizerImpl.jflex) implements Word Break rules from the Unicode Text Segmentation algorithm, as specified in [Unicode Standard Annex #29](http://unicode.org/reports/tr29/) as well as URL and e-mail addresses
   * [ClassicTokenizerImpl.jflex](https://git-wip-us.apache.org/repos/asf?p=lucene-solr.git;a=blob;f=lucene/analysis/common/src/java/org/apache/lucene/analysis/standard/ClassicTokenizerImpl.jflex) implements the classic lucene StandardTokenizer up until v3.0 
   * [HTMLStripCharFilter.jflex](https://git-wip-us.apache.org/repos/asf?p=lucene-solr.git;a=blob;f=lucene/analysis/common/src/java/org/apache/lucene/analysis/charfilter/HTMLStripCharFilter.jflex) a CharFilter that wraps another Reader and attempts to strip out HTML constructs.
 
-### idea-jflex (https://github.com/jflex-de/idea-jflex/)
+### idea-jflex
 
 A IntelliJ plugin for Flex files.
+[jflex-de/idae-jflex](https://github.com/jflex-de/idea-jflex/)
 
   * [JFlex.flex](https://github.com/jflex-de/idea-jflex/blob/master/src/org/intellij/lang/jflex/lexer/JFlex.flex) The lexer for `.flex` files themselves.
 
-### JetBrains IntelliJ IDEA Community Edition (http://www.jetbrains.org/)
+### JetBrains IntelliJ IDEA Community Edition
+
+The Java IDE by JetBrains.
+https://www.jetbrains.com/idea/
 
 **N.B.** IntelliJ uses a forked version of JFlex. See [issue #199](https://github.com/jflex-de/jflex/issues/199) for details.
 
@@ -43,11 +48,29 @@ A IntelliJ plugin for Flex files.
   * [_HtmlLexer.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/xml/xml-psi-impl/src/com/intellij/lexer/_HtmlLexer.flex)
   * [_XmlLexer.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/xml/xml-psi-impl/src/com/intellij/lexer/_XmlLexer.flex)
 
-### Jsyntaxpane (https://github.com/nordfalk/jsyntaxpane)
+### Jsyntaxpane
 
-Text highlighting for many programming languages: bash, C, CPP, Clojure, groovy, Java, JavaScript, Lua, Propeties, Ruby, Scala, SQL, XHTML, XML, XPath
+Text highlighting for many programming languages. [nordfalk/jsyntaxpane](https://github.com/nordfalk/jsyntaxpane)
 
-  * https://github.com/nordfalk/jsyntaxpane/tree/master/jsyntaxpane/src/main/jflex/jsyntaxpane/lexers
+  * [bash.flex](https://github.com/nordfalk/jsyntaxpane/tree/master/jsyntaxpane/src/main/jflex/jsyntaxpane/lexers/bash.flex) Bash
+  * [c.flex](https://github.com/nordfalk/jsyntaxpane/tree/master/jsyntaxpane/src/main/jflex/jsyntaxpane/lexers/c.flex) C
+  * [clojure.flex](https://github.com/nordfalk/jsyntaxpane/tree/master/jsyntaxpane/src/main/jflex/jsyntaxpane/lexers/clojure.flex) Clojure
+  * [cpp.flex](https://github.com/nordfalk/jsyntaxpane/tree/master/jsyntaxpane/src/main/jflex/jsyntaxpane/lexers/cpp.flex) C++
+  * [dosbatch.flex](https://github.com/nordfalk/jsyntaxpane/tree/master/jsyntaxpane/src/main/jflex/jsyntaxpane/lexers/dosbatch.flex) DOS Batch
+  * [groovy.flex](https://github.com/nordfalk/jsyntaxpane/tree/master/jsyntaxpane/src/main/jflex/jsyntaxpane/lexers/groovy.flex) Groovy
+  * [java.flex](https://github.com/nordfalk/jsyntaxpane/tree/master/jsyntaxpane/src/main/jflex/jsyntaxpane/lexers/java.flex) Java
+  * [javascript.flex](https://github.com/nordfalk/jsyntaxpane/tree/master/jsyntaxpane/src/main/jflex/jsyntaxpane/lexers/javascript.flex) JavaScript
+  * [jflex.flex](https://github.com/nordfalk/jsyntaxpane/tree/master/jsyntaxpane/src/main/jflex/jsyntaxpane/lexers/jflex.flex) JFlex
+  * [lua.flex](https://github.com/nordfalk/jsyntaxpane/tree/master/jsyntaxpane/src/main/jflex/jsyntaxpane/lexers/lua.flex) Lua
+  * [properties.flex](https://github.com/nordfalk/jsyntaxpane/tree/master/jsyntaxpane/src/main/jflex/jsyntaxpane/lexers/properties.flex) Properties
+  * [python.flex](https://github.com/nordfalk/jsyntaxpane/tree/master/jsyntaxpane/src/main/jflex/jsyntaxpane/lexers/python.flex) Python
+  * [ruby.flex](https://github.com/nordfalk/jsyntaxpane/tree/master/jsyntaxpane/src/main/jflex/jsyntaxpane/lexers/ruby.flex) Ruby
+  * [scala.flex](https://github.com/nordfalk/jsyntaxpane/tree/master/jsyntaxpane/src/main/jflex/jsyntaxpane/lexers/scala.flex) Scala
+  * [sql.flex](https://github.com/nordfalk/jsyntaxpane/tree/master/jsyntaxpane/src/main/jflex/jsyntaxpane/lexers/sql.flex) SQL
+  * [tal.flex](https://github.com/nordfalk/jsyntaxpane/tree/master/jsyntaxpane/src/main/jflex/jsyntaxpane/lexers/tal.flex) tal
+  * [xhtml.flex](https://github.com/nordfalk/jsyntaxpane/tree/master/jsyntaxpane/src/main/jflex/jsyntaxpane/lexers/xhtml.flex) XHTML
+  * [xml.flex](https://github.com/nordfalk/jsyntaxpane/tree/master/jsyntaxpane/src/main/jflex/jsyntaxpane/lexers/xml.flex) XML
+  * [xpath.flex](https://github.com/nordfalk/jsyntaxpane/tree/master/jsyntaxpane/src/main/jflex/jsyntaxpane/lexers/xpath.flex) XPath
 
 ### json-simple parser (https://github.com/fangyidong/json-simple)
 
