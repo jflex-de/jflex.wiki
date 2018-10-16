@@ -15,7 +15,7 @@ A high-performance, full-featured text search engine.
 
 A IntelliJ plugin for Flex files.
 
-  * [JFlex.flex](https://github.com/jflex-de/idea-jflex/blob/master/src/org/intellij/lang/jflex/lexer/JFlex.flex) The lexer for `.jflex` files.
+  * [JFlex.flex](https://github.com/jflex-de/idea-jflex/blob/master/src/org/intellij/lang/jflex/lexer/JFlex.flex) The lexer for `.flex` files themselves.
 
 ### JetBrains IntelliJ IDEA Community Edition (http://www.jetbrains.org/)
 
@@ -53,6 +53,10 @@ Text highlighting for many programming languages: bash, C, CPP, Clojure, groovy,
 
   * [json.lex](https://github.com/fangyidong/json-simple/blob/master/doc/json.lex) A lexer definition for JavaScript Json format.
 
+### json-parer (https://github.com/kimeshan/json-parser)
+
+  * json [Scanner.flex](https://github.com/kimeshan/json-parser/blob/master/jflex/Scanner.jflex)
+
 ### Standford NLP (https://stanfordnlp.github.io/CoreNLP/)
 
   * [negrapenn.flex](https://github.com/stanfordnlp/CoreNLP/blob/master/src/edu/stanford/nlp/trees/international/negra/negrapenn.flex)  A lexer for the Penn Treebank-style context-free version of the [NEGRA corpus](http://www.coli.uni-saarland.de/projects/sfb378/negra-corpus/negra-corpus.html).
@@ -63,6 +67,11 @@ Text highlighting for many programming languages: bash, C, CPP, Clojure, groovy,
   * [json](https://svn.cms.waikato.ac.nz/svn/weka/trunk/weka/src/main/java/weka/core/json/Scanner.jflex)
 
 ## Other implementations
+
+### cminor
+
+A compiler for "C minor" (a reduced version of the C progamming language) that produces AT&T assembly.
+[bdusell/cmior](https://github.com/bdusell/cminor)
 
 ### Arboreal XML browser (http://archimedes.fas.harvard.edu/arboreal/)
 
@@ -97,7 +106,7 @@ Alternatively look in each (sub)directory for *.lex files:
 
 ### RSyntaxTextArea (http://fifesoft.com/rsyntaxtextarea/)
 
-Look for *.flex files: 
+Look for `*.flex` files: 
 
   * https://github.com/bobbylight/RSyntaxTextArea/tree/master/RSyntaxTextArea/src/main/java/org/fife/ui/rsyntaxtextarea/modes
 
@@ -112,11 +121,19 @@ Look for *.flex files:
 
 ## Articles and examples
 
-### Article: "Converting MIF to XML - Java Version"
+### Github sample: Chronicles (2016)
 
-  * [Article](http://qnot.org/2007/02/01/converting-mif-to-xml---java-version/)
+Learn how to create a new programming language and write your own compiler.
 
-### Article: "Handling Uncommon File Formats - Introducing Lexers"
+https://github.com/hexpheus/Chronicle
 
-  * See .zip file from link "in this file": http://www.javaranch.com/journal/2008/04/Journal200804.jsp#a4 
+### Article: "Handling Uncommon File Formats - Introducing Lexers" (2008)
+
+in [Java ranch](http://www.javaranch.com/journal/2008/04/Journal200804.jsp#a4).
+See .zip file from link "in this file"
+
+### Article: "Converting MIF to XML - Java Version" (2007)
+
+[Article](http://qnot.org/2007/02/01/converting-mif-to-xml---java-version/)
+
 
