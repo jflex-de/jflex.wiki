@@ -133,12 +133,12 @@ Look for *.jflex files:
 
 ### OpenGrok (http://opengrok.github.io/OpenGrok/)
 
-  * [All .lex files in project](https://github.com/OpenGrok/OpenGrok/search?l=Lex&q=extension%3Alex&type=Code&utf8=%E2%9C%93)
+  * [All .lex or .lexh files in project](https://github.com/oracle/OpenGrok/search?utf8=✓&q=extension%3Alex+extension%3Alexh&type=Code)
 
 Alternatively look in each (sub)directory for *.lex files:
  
-  * https://github.com/OpenGrok/OpenGrok/tree/master/src/org/opensolaris/opengrok/analysis/
-  * https://github.com/OpenGrok/OpenGrok/tree/master/src/org/opensolaris/opengrok/search/context/ 
+  * https://github.com/oracle/opengrok/tree/master/opengrok-indexer/src/main/resources/analysis/c/
+  * https://github.com/oracle/opengrok/tree/master/opengrok-indexer/src/main/resources/search/context/ 
 
 ### RSyntaxTextArea (http://fifesoft.com/rsyntaxtextarea/)
 
@@ -188,5 +188,4 @@ See .zip file from link "in this file"
 ### Article: "Converting MIF to XML - Java Version" (2007)
 
 [Article](http://qnot.org/2007/02/01/converting-mif-to-xml---java-version/)
-
 
