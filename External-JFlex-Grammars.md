@@ -137,7 +137,7 @@ Look for *.jflex files:
 
 Alternatively look in each (sub)directory for *.lex files:
  
-  * https://github.com/oracle/opengrok/tree/master/opengrok-indexer/src/main/resources/analysis/c/
+  * https://github.com/oracle/opengrok/tree/master/opengrok-indexer/src/main/resources/analysis/
   * https://github.com/oracle/opengrok/tree/master/opengrok-indexer/src/main/resources/search/context/ 
 
 ### RSyntaxTextArea (http://fifesoft.com/rsyntaxtextarea/)
