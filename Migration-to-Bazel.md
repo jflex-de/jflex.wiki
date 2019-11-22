@@ -1,15 +1,57 @@
-[@regisd](https://github.com/regisd) is attempting to migrate the build of JFlex from Maven to [Bazel](https://bazel.build/).
+[@regisd](https://github.com/regisd) is attempting to migrate the build of JFlex from [Maven](https://maven.apache.org/) to [Bazel](https://bazel.build/).
+
+# Motivation (very opinionated, you are free to think otherwise)
+
+JFlex is currently built with the Maven build system.
+Maven had good promises (central repository of jars, dependency management, conventional build steps, well defined build, etc.).
+And the central repository has been great value to the whole Java ecosystem. 
+
+However, Maven isn't satisfactory in many other ways.
+
+## Maven didn't deliver its promises
+
+However, Maven failed short in many areas:
+
+* As long as the project is simple, everything goes well. But if when a project can't follow the convention, it's a long fight with the configuration of the plugins.
+* The promise of having a reproducible build is a lie. The Maven plugins become incompatible with every upgrade of Java or Maven.
+* The XML based configuration is extremely verbose.
+* The documentation was extremely lacking or outdated.
+* Incremental builds are inexistant or broken
+
+## Running the testsuite is slow
+
+If we ask to run the test suite, Maven will run all tests are executed again, even if the code is unchanged.
+And the testsuite takes time — around 10 minutes on Travis.
+
+## Bazel is offers faster build and testing
+
+Bazel which was open-sourced by Google in 2015, after being used internally at scale for years.
+
+Bazel manages the graph dependency very well.
+If a test in added, or the documentation is modified, the other tests run in a couple seconds because
+their execution is cached.
+That's why @regisd is attempting to [migrate the tests to Bazel][project-bazel].
+
 
 # Phases
 
 1. Maven main build system.
-   - Add Bazel BUILD on modules, one by one.
+   - Add Bazel BUILD on JFlex modules, one by one.
+     ✔ JFlex can be compiled with bazel.
+   - Build Unicode properties with Maven.
+     [WIP]
+   - Migrate test suite to Bazel
 2. Bazel main build system.
-   - Maven kept as a backup.
-   - People who want to simply use jflex, can download the targz distribution. The targz doesn't contain java sources.
+   - Bazel is the main build system used by developers.
+     Maven is kept as a backup.
+   - People who want to simply use jflex, can download the targz distribution.
+     The targz doesn't contain java sources.
    - People who want to build clone the git repo and use bazel.
 3. Bazel unique build system.
-   - Remove obsolete code.
+   - Only the Maveb plugin is built with Maven.
+   - POM is removed.
+   - testcases are removed
+   - maven-uniocde-plugin is removed
 4. Optional: reorganise directory structure.
 
 
@@ -18,21 +60,19 @@
 
 https://github.com/jflex-de/jflex/pull/395
 
-## jflex-maven-plugin
-
-### Bazel Rule instead
+## Bazel Rule
 
 status: very easy, done [PR #401](https://github.com/jflex-de/jflex/pull/401)
 
 See [bazel_rules](https://jflex-de.github.io/bazel_rules/)
 
-### plugin itself
+## jflex-maven-plugin
 
 status: hard, not started
 
 Ideally, we need to infer the deps to generate a pom.xml
 
-## Examples
+# Examples
 
 status: Very easy, done on "simple". [PR #401](https://github.com/jflex-de/jflex/pull/401)
 
@@ -52,18 +92,17 @@ status: easy (once cup rule and jflex rule are done), done [PR #444](https://git
 
 ## testsuite
 
-### jflex-testsuite-maven-plugin
-
-status: obsolete, won't do
-
-### testsuite
-
 status: hard, WIP
 
 - custom test runner
 - custom format to define test cases (.test)
 - a lot of convention on the input name, the golden file name, etc.
 - handling generation failure or compilation failures as expected
+
+
+## jflex-testsuite-maven-plugin
+
+status: obsolete, won't do
 
 ## uberjar
 
@@ -75,7 +114,7 @@ status: needs investigation
 
 Anyone who wants to build from source clones the git repo and uses Maven.
 
-The repo looks like this:
+The source code directory structure looks like this:
 
 ```
 ├── bazel-*                           [REMOVED for targz]
@@ -179,3 +218,6 @@ This is the flattest structure that works well with Maven and makes releasing th
                 ├── ComplexSymbolFactory.java
                 └── lr_parser.java
 ```
+
+
+[project-bazel]: https://github.com/jflex-de/jflex/projects/12
