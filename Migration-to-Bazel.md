@@ -23,7 +23,7 @@ However, Maven failed short in many areas:
 If we ask to run the test suite, Maven will run all tests are executed again, even if the code is unchanged.
 And the testsuite takes time — around 10 minutes on Travis.
 
-## Bazel is offers faster build and testing
+## Bazel offers faster build and testing
 
 Bazel which was open-sourced by Google in 2015, after being used internally at scale for years.
 
@@ -72,7 +72,7 @@ status: hard, not started
 
 Ideally, we need to infer the deps to generate a pom.xml
 
-# Examples
+## Examples
 
 status: Very easy, done on "simple". [PR #401](https://github.com/jflex-de/jflex/pull/401)
 
