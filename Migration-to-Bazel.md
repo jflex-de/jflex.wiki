@@ -1,6 +1,8 @@
 [@regisd](https://github.com/regisd) is attempting to migrate the build of JFlex from [Maven](https://maven.apache.org/) to [Bazel](https://bazel.build/).
 
-# Motivation (very opinionated, you are free to think otherwise)
+# Motivation
+
+**Disclaimer** very opinionated, you are free to think otherwise.
 
 JFlex is currently built with the Maven build system.
 Maven had good promises (central repository of jars, dependency management, conventional build steps, well defined build, etc.).
@@ -30,17 +32,18 @@ Bazel which was open-sourced by Google in 2015, after being used internally at s
 Bazel manages the graph dependency very well.
 If a test in added, or the documentation is modified, the other tests run in a couple seconds because
 their execution is cached.
-That's why @regisd is attempting to [migrate the tests to Bazel][project-bazel].
+That's why @regisd is attempting to migrate the everything to Bazel.
 
 
-# Phases
+# Migration Phases
 
-1. Maven main build system.
+1. Maven is the main build system. Migration in progress.
    - Add Bazel BUILD on JFlex modules, one by one.
-     ✔ JFlex can be compiled with bazel.
+     Status ✔ JFlex can be compiled with bazel.
    - Build Unicode properties with Maven.
-     [WIP]
+     Status [WIP]
    - Migrate test suite to Bazel
+     Status [WIP]
 2. Bazel main build system.
    - Bazel is the main build system used by developers.
      Maven is kept as a backup.
@@ -56,43 +59,58 @@ That's why @regisd is attempting to [migrate the tests to Bazel][project-bazel].
 
 
 # Tasks
-## Environnement
 
-https://github.com/jflex-de/jflex/pull/395
+See [project Bazel][project-bazel]
+
+## Continuous integration
+
+- Initial attempt of using Travis [PR #395](https://github.com/jflex-de/jflex/pull/395)
+- Currently using Cirrus
+
+<a href="https://cirrus-ci.com/github/jflex-de/jflex/master">
+  <img alt="Bazel build status" src="https://api.cirrus-ci.com/github/jflex-de/jflex.svg" height="20">
+</a>
 
 ## Bazel Rule
 
-status: very easy, done [PR #401](https://github.com/jflex-de/jflex/pull/401)
+difficulty: very easy
+
+Status ✔ [PR #401](https://github.com/jflex-de/jflex/pull/401)
 
 See [bazel_rules](https://jflex-de.github.io/bazel_rules/)
 
 ## jflex-maven-plugin
 
-status: hard, not started
+difficulty: very hard
+
+status: not started, probably the only piece that will stay as a Maven artifact.
 
 Ideally, we need to infer the deps to generate a pom.xml
 
 ## Examples
 
-status: Very easy, done on "simple". [PR #401](https://github.com/jflex-de/jflex/pull/401)
+difficulty: easy
+
+Status ✔ on "simple". [PR #401](https://github.com/jflex-de/jflex/pull/401)
 
 ## CUP
 
-### cup Bazel rule
-status: Easy, done. [PR #442](https://github.com/jflex-de/jflex/pull/442)
+### Replace cup-maven-plugin by Bazel rule
 
+difficulty: Very easy
 
-### cup-maven-plugin
-
-status: obsolete, won't do
+Status ✔ [PR #442](https://github.com/jflex-de/jflex/pull/442)
 
 ## Jflex itself
 
-status: easy (once cup rule and jflex rule are done), done [PR #444](https://github.com/jflex-de/jflex/pull/444)
+difficulty: easy (once cup rule and jflex rule are done)
+
+Status ✔ [PR #444](https://github.com/jflex-de/jflex/pull/444)
 
 ## testsuite
 
-status: hard, WIP
+difficulty: hard
+status: WIP (More below)
 
 - custom test runner
 - custom format to define test cases (.test)
@@ -106,7 +124,7 @@ status: obsolete, won't do
 
 ## uberjar
 
-status: needs investigation
+status: native behavior of Bazel for `java_bin`.
 
 # Target directory structure
 
@@ -186,7 +204,7 @@ This is the flattest structure that works well with Maven and makes releasing th
 │   ├── intro.md
 │   └── template.tex
 ├── java
-│   └── jflex
+│   └── jflex // consider splitting de.flex.* for tools and jflex.* for core generator
 │       ├── LexGenerator.java
 │       ├── gui
 │       ├── lexparse.flex
