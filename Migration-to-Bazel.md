@@ -110,16 +110,15 @@ Status ✔ [PR #444](https://github.com/jflex-de/jflex/pull/444)
 
 ## Migrate testsuite
 
-Replace jflex-testsuite-maven-plugin by a testsuite made of `java_test`
-
-difficulty: hard, long
+Replace jflex-testsuite-maven-plugin and the test case by a testsuite made of `java_test`
 
 status: WIP (More below)
+
 - some tests have been migrated already
 - tests of golden input/output can be migrated automatically with migration tool
-- tests that assert that a 
+- tests that assert that an exception in the jflex generation can use a simple `@JflexTestRunner`
 
-### Migrate a golden test automatically
+### Migrate a golden test
 
 If you want to contribute, here is how to migrate a test from maven-based
 [testsuite/testcases](https://github.com/jflex-de/jflex/tree/master/testsuite/testcases)
@@ -130,12 +129,22 @@ The [migration tool](https://github.com/jflex-de/jflex/tree/master/java/jflex/mi
 
 For instance, to migrate "caseless-jflex":
 
-```
-# You need to indicate the absolute path of the maven-based case:
-bazel run java/jflex/migration:migrator -- ~/Projects/jflex/testsuite/testcases/src/test/cases/caseless-jflex
-# Copy the files, as the tool tells you
-# cp -r /tmp/caseless_jflex ~/Projects/jflex/javatests/jflex/testcase
-```
+1. Use migration tool
+   ```
+   # You need to indicate the absolute path of the maven-based case:
+   bazel run java/jflex/migration:migrator -- ~/Projects/jflex/testsuite/testcases/src/test/cases/caseless-jflex
+   ```
+2. Copy the files, as the tool tells you, e.g.
+   ```
+   # cp -r /tmp/caseless_jflex ~/Projects/jflex/javatests/jflex/testcase
+   ```
+4. Commit as is
+5. Review the changes, update the javadoc if it points to an old bug in sourceforge, and test that the case passes
+   ```
+   bazel test //javatests/jflex/testcase/...
+   ```
+6. Commit and send for review
+
 
 ### Migrate a test to a unit test
 
@@ -229,8 +238,7 @@ is a simple example.
        }
      ```
      - Please use [Google truth][truth] to write the assertions.
-4. Add test target.
-   - Add a the corresponding `java_test`.
+4. Add test target (the migration tool created a "GoldenTest", just rename)
      ```python
         java_test(
             name = "BolTest",
