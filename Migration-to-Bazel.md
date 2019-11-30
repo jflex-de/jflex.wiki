@@ -108,7 +108,9 @@ difficulty: easy (once cup rule and jflex rule are done)
 Status ✔ [PR #444](https://github.com/jflex-de/jflex/pull/444)
 
 
-## Replace jflex-testsuite-maven-plugin by a testsuite made of `java_test`
+## Migrate testsuite
+
+Replace jflex-testsuite-maven-plugin by a testsuite made of `java_test`
 
 difficulty: hard, long
 
