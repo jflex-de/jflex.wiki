@@ -149,8 +149,8 @@ For instance, to migrate "caseless-jflex":
 ### Migrate a test to a unit test
 
 There are a few more steps to migrate a test to a unit test not relying on golden files, and
-[testcase/bol](https://github.com/jflex-de/jflex/tree/master/javatests/jflex/testcase/bol)
-is a simple example.
+PR #592 on [testcase/caseless](https://github.com/jflex-de/jflex/tree/master/javatests/jflex/testcase/caseless)
+is a simple example of how the GoldenTest was transformed into a unit test.
 
 1. Generate a scanner from the flex file with the `jflex` rule, by creating a
    build target (this is done automatically by the migrator).
