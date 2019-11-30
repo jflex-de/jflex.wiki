@@ -264,6 +264,23 @@ In that case, you can use a custom [https://github.com/jflex-de/jflex/blob/maste
 Example: [EofPipeActionTest](https://github.com/jflex-de/jflex/blob/master/javatests/jflex/testcase/action_pipe/EofPipeActionTest.java).
 
 
+### Tests Not migrated
+
+- **ccl_pre** with JDK variants.
+  ccl-pre/ccl2.test was not migrated.
+  Bazel makes it hard to change the runtime.
+- **cup2private**
+  JFlex has a `%cup2` directive, but I don't know where to get 
+  [cup2](https://versioncontrolseidl.in.tum.de/parsergenerators/cup2)
+  itself. There is apparently no release.
+- **encoding**.
+  Bazel makes it hard to
+  [change the encoding used by javac](https://stackoverflow.com/a/43472003/94363).
+  It's UTF-8 by default.
+  And the use of `--encoding` changes both the input `.flex` and the generated `.java`
+  files.
+
+
 ## uberjar
 
 status: native behavior of Bazel for `java_bin`.
