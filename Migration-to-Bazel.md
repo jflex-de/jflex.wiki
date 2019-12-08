@@ -281,7 +281,7 @@ Example: [EofPipeActionTest](https://github.com/jflex-de/jflex/blob/master/javat
   files.
 - **filename** (#399) because Bazel doesn't allow `\` anyways
   > BUILD:8:1: //javatests/jflex/testcase/filename:FilenameTest: invalid label 'filename\u000AFILE_NAMES_MUST_BE_ESCAPED\u000A.flex' in element 0 of attribute 'data' in 'java_test' rule: invalid target name 'filename\u000AFILE_NAMES_MUST_BE_ESCAPED\u000A.flex': target names may not contain '\'
-
+- **java** because the tests are large integration tests, and it's unclear to me what is their benefit.
 
 ## uberjar
 
