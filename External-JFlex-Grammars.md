@@ -15,9 +15,9 @@ http://lucene.apache.org/
 ### idea-jflex
 
 A IntelliJ plugin for Flex files.
-[jflex-de/idae-jflex](https://github.com/jflex-de/idea-jflex/)
+[jflex-de/idea-jflex](https://github.com/jflex-de/idea-jflex/)
 
-  * [JFlex.flex](https://github.com/jflex-de/idea-jflex/blob/master/src/org/intellij/lang/jflex/lexer/JFlex.flex) The lexer for `.flex` files themselves.
+  * [JFlex.flex](https://github.com/jflex-de/idea-jflex/blob/master/src/main/java/org/intellij/lang/jflex/lexer/JFlex.flex) The lexer for `.flex` files themselves.
 
 ### JetBrains IntelliJ IDEA Community Edition
 
