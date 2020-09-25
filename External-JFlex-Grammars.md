@@ -14,7 +14,7 @@ http://lucene.apache.org/
 
 ### idea-jflex
 
-A IntelliJ plugin for Flex files.
+An IntelliJ plugin for Flex files.
 [jflex-de/idea-jflex](https://github.com/jflex-de/idea-jflex/)
 
   * [JFlex.flex](https://github.com/jflex-de/idea-jflex/blob/master/src/main/java/org/intellij/lang/jflex/lexer/JFlex.flex) The lexer for `.flex` files themselves.
@@ -34,7 +34,7 @@ https://www.jetbrains.com/idea/
   * [FileTemplateTextLexer.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/platform/lang-impl/src/com/intellij/ide/fileTemplates/impl/FileTemplateTextLexer.flex)
   * [rest.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/python/rest/src/com/jetbrains/rest/lexer/rest.flex)
   * [cfg.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/python/src/com/jetbrains/python/buildout/config/lexer/buildout.cfg.flex) for config files
-  * [Python.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/python/src/com/jetbrains/python/lexer/Python.flex)for Python
+  * [Python.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/python/python-psi-impl/src/com/jetbrains/python/lexer/Python.flex)for Python
   * [PyType.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/python/src/com/jetbrains/python/psi/types/PyType.flex)
   * [regexp-lexer.flex](https://upsource.jetbrains.com/idea-ce/file/HEAD/RegExpSupport/src/org/intellij/lang/regexp/regexp-lexer.flex) for regular expressions
 
@@ -110,7 +110,7 @@ Uses a custom grammar to describe tests.
 
 ### cminor
 
-A compiler for "C minor" (a reduced version of the C progamming language) that produces AT&T assembly.
+A compiler for "C minor" (a reduced version of the C programming language) that produces AT&T assembly.
 [bdusell/cmior](https://github.com/bdusell/cminor)
 
 ### djinni
@@ -188,4 +188,3 @@ See .zip file from link "in this file"
 ### Article: "Converting MIF to XML - Java Version" (2007)
 
 [Article](http://qnot.org/2007/02/01/converting-mif-to-xml---java-version/)
-
